@@ -1,0 +1,828 @@
+[
+  {
+    "id": "conv-6352-2026-05",
+    "store_code": "6352",
+    "store_name": "HomeTown Kolkata \u2013 Homeland Bhavanipur",
+    "city": "Kolkata",
+    "zone": "EAST",
+    "state": "West Bengal",
+    "manager_name": "Sarbajit Dutta Gupta",
+    "manager_id": "700429",
+    "period_key": "2026-05",
+    "total_footfall": 696,
+    "total_leads": 188,
+    "total_converted": 36,
+    "conversion_pct": 19,
+    "performance_status": "critical",
+    "sales_amount": 1692432,
+    "avg_order_value": 47012,
+    "category_breakdown": [
+      {
+        "category": "Mattress",
+        "leads": 114,
+        "converted": 30,
+        "conversion_pct": 26,
+        "sales_amount": 1220910
+      },
+      {
+        "category": "Dining",
+        "leads": 29,
+        "converted": 6,
+        "conversion_pct": 22,
+        "sales_amount": 222492
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 20,
+        "converted": 2,
+        "conversion_pct": 12,
+        "sales_amount": 98656
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 25,
+        "converted": 4,
+        "conversion_pct": 16,
+        "sales_amount": 272472
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6357-2026-05",
+    "store_code": "6357",
+    "store_name": "HomeTown Kolkata \u2013 DCN Mall",
+    "city": "Kolkata",
+    "zone": "EAST",
+    "state": "West Bengal",
+    "manager_name": "Niladri Sanyal",
+    "manager_id": "075770",
+    "period_key": "2026-05",
+    "total_footfall": 640,
+    "total_leads": 166,
+    "total_converted": 60,
+    "conversion_pct": 36,
+    "performance_status": "excellent",
+    "sales_amount": 2670900,
+    "avg_order_value": 44515,
+    "category_breakdown": [
+      {
+        "category": "Dining",
+        "leads": 20,
+        "converted": 6,
+        "conversion_pct": 31,
+        "sales_amount": 376176
+      },
+      {
+        "category": "Home Decor",
+        "leads": 41,
+        "converted": 14,
+        "conversion_pct": 34,
+        "sales_amount": 632646
+      },
+      {
+        "category": "Bedroom",
+        "leads": 26,
+        "converted": 9,
+        "conversion_pct": 36,
+        "sales_amount": 375282
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 22,
+        "converted": 8,
+        "conversion_pct": 38,
+        "sales_amount": 330704
+      },
+      {
+        "category": "Mattress",
+        "leads": 31,
+        "converted": 11,
+        "conversion_pct": 37,
+        "sales_amount": 575685
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 26,
+        "converted": 7,
+        "conversion_pct": 27,
+        "sales_amount": 455756
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6346-2026-05",
+    "store_code": "6346",
+    "store_name": "HomeTown Siliguri \u2013 Cosmos Mall",
+    "city": "Siliguri",
+    "zone": "EAST",
+    "state": "West Bengal",
+    "manager_name": "Himansu Sekhar Nayak",
+    "manager_id": "310555",
+    "period_key": "2026-05",
+    "total_footfall": 750,
+    "total_leads": 191,
+    "total_converted": 59,
+    "conversion_pct": 31,
+    "performance_status": "good",
+    "sales_amount": 2394338,
+    "avg_order_value": 40582,
+    "category_breakdown": [
+      {
+        "category": "Modular Kitchen",
+        "leads": 25,
+        "converted": 10,
+        "conversion_pct": 42,
+        "sales_amount": 499350
+      },
+      {
+        "category": "Home Decor",
+        "leads": 57,
+        "converted": 13,
+        "conversion_pct": 23,
+        "sales_amount": 653328
+      },
+      {
+        "category": "Dining",
+        "leads": 47,
+        "converted": 11,
+        "conversion_pct": 24,
+        "sales_amount": 659021
+      },
+      {
+        "category": "Bedroom",
+        "leads": 21,
+        "converted": 7,
+        "conversion_pct": 35,
+        "sales_amount": 412363
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 20,
+        "converted": 6,
+        "conversion_pct": 32,
+        "sales_amount": 349698
+      },
+      {
+        "category": "Mattress",
+        "leads": 21,
+        "converted": 6,
+        "conversion_pct": 27,
+        "sales_amount": 314976
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6140-2026-05",
+    "store_code": "6140",
+    "store_name": "HomeTown Lucknow \u2013 Gomti Nagar",
+    "city": "Lucknow",
+    "zone": "NORTH",
+    "state": "Uttar Pradesh",
+    "manager_name": "Sanjay Pandey",
+    "manager_id": "047999",
+    "period_key": "2026-05",
+    "total_footfall": 411,
+    "total_leads": 178,
+    "total_converted": 68,
+    "conversion_pct": 38,
+    "performance_status": "excellent",
+    "sales_amount": 3998808,
+    "avg_order_value": 58806,
+    "category_breakdown": [
+      {
+        "category": "Home Decor",
+        "leads": 68,
+        "converted": 24,
+        "conversion_pct": 36,
+        "sales_amount": 1185408
+      },
+      {
+        "category": "Mattress",
+        "leads": 63,
+        "converted": 24,
+        "conversion_pct": 38,
+        "sales_amount": 927960
+      },
+      {
+        "category": "Dining",
+        "leads": 23,
+        "converted": 7,
+        "conversion_pct": 29,
+        "sales_amount": 389711
+      },
+      {
+        "category": "Bedroom",
+        "leads": 24,
+        "converted": 10,
+        "conversion_pct": 40,
+        "sales_amount": 525460
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6343-2026-05",
+    "store_code": "6343",
+    "store_name": "HomeTown Nagpur \u2013 Wardha Road",
+    "city": "Nagpur",
+    "zone": "WEST",
+    "state": "Maharashtra",
+    "manager_name": "Manoj Raut",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 460,
+    "total_leads": 214,
+    "total_converted": 79,
+    "conversion_pct": 37,
+    "performance_status": "excellent",
+    "sales_amount": 4860396,
+    "avg_order_value": 61524,
+    "category_breakdown": [
+      {
+        "category": "Mattress",
+        "leads": 38,
+        "converted": 13,
+        "conversion_pct": 35,
+        "sales_amount": 573950
+      },
+      {
+        "category": "Bedroom",
+        "leads": 51,
+        "converted": 22,
+        "conversion_pct": 44,
+        "sales_amount": 1148818
+      },
+      {
+        "category": "Home Decor",
+        "leads": 74,
+        "converted": 33,
+        "conversion_pct": 45,
+        "sales_amount": 2018775
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 25,
+        "converted": 8,
+        "conversion_pct": 34,
+        "sales_amount": 352520
+      },
+      {
+        "category": "Dining",
+        "leads": 26,
+        "converted": 11,
+        "conversion_pct": 43,
+        "sales_amount": 740773
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6139-2026-05",
+    "store_code": "6139",
+    "store_name": "HomeTown Patna \u2013 Bhavya Iconic Tower",
+    "city": "Patna",
+    "zone": "EAST",
+    "state": "Bihar",
+    "manager_name": "Rakesh Kumar Singh",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 426,
+    "total_leads": 172,
+    "total_converted": 38,
+    "conversion_pct": 22,
+    "performance_status": "needs_push",
+    "sales_amount": 1634304,
+    "avg_order_value": 43008,
+    "category_breakdown": [
+      {
+        "category": "Mattress",
+        "leads": 53,
+        "converted": 11,
+        "conversion_pct": 20,
+        "sales_amount": 393272
+      },
+      {
+        "category": "Bedroom",
+        "leads": 23,
+        "converted": 8,
+        "conversion_pct": 33,
+        "sales_amount": 419888
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 30,
+        "converted": 4,
+        "conversion_pct": 15,
+        "sales_amount": 216936
+      },
+      {
+        "category": "Dining",
+        "leads": 23,
+        "converted": 4,
+        "conversion_pct": 17,
+        "sales_amount": 258940
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 20,
+        "converted": 4,
+        "conversion_pct": 20,
+        "sales_amount": 271224
+      },
+      {
+        "category": "Home Decor",
+        "leads": 23,
+        "converted": 4,
+        "conversion_pct": 17,
+        "sales_amount": 273084
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6150-2026-05",
+    "store_code": "6150",
+    "store_name": "HomeTown Pune \u2013 Seasons Mall Hadapsar",
+    "city": "Pune",
+    "zone": "WEST",
+    "state": "Maharashtra",
+    "manager_name": "Surendra Chaudhary",
+    "manager_id": "322951",
+    "period_key": "2026-05",
+    "total_footfall": 717,
+    "total_leads": 236,
+    "total_converted": 92,
+    "conversion_pct": 39,
+    "performance_status": "excellent",
+    "sales_amount": 5026420,
+    "avg_order_value": 54635,
+    "category_breakdown": [
+      {
+        "category": "Mattress",
+        "leads": 82,
+        "converted": 24,
+        "conversion_pct": 29,
+        "sales_amount": 1015944
+      },
+      {
+        "category": "Dining",
+        "leads": 43,
+        "converted": 16,
+        "conversion_pct": 38,
+        "sales_amount": 811072
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 23,
+        "converted": 8,
+        "conversion_pct": 36,
+        "sales_amount": 321288
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 22,
+        "converted": 10,
+        "conversion_pct": 44,
+        "sales_amount": 395350
+      },
+      {
+        "category": "Bedroom",
+        "leads": 44,
+        "converted": 20,
+        "conversion_pct": 46,
+        "sales_amount": 864820
+      },
+      {
+        "category": "Home Decor",
+        "leads": 22,
+        "converted": 7,
+        "conversion_pct": 33,
+        "sales_amount": 463036
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6036-2026-05",
+    "store_code": "6036",
+    "store_name": "HomeTown Bhubaneswar \u2013 Janpath",
+    "city": "Bhubaneswar",
+    "zone": "EAST",
+    "state": "Odisha",
+    "manager_name": "Suraj Panda",
+    "manager_id": "338092",
+    "period_key": "2026-05",
+    "total_footfall": 519,
+    "total_leads": 202,
+    "total_converted": 55,
+    "conversion_pct": 27,
+    "performance_status": "needs_push",
+    "sales_amount": 3040950,
+    "avg_order_value": 55290,
+    "category_breakdown": [
+      {
+        "category": "Bedroom",
+        "leads": 67,
+        "converted": 21,
+        "conversion_pct": 31,
+        "sales_amount": 1447299
+      },
+      {
+        "category": "Mattress",
+        "leads": 48,
+        "converted": 10,
+        "conversion_pct": 20,
+        "sales_amount": 512460
+      },
+      {
+        "category": "Home Decor",
+        "leads": 23,
+        "converted": 4,
+        "conversion_pct": 19,
+        "sales_amount": 228624
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 20,
+        "converted": 7,
+        "conversion_pct": 35,
+        "sales_amount": 350560
+      },
+      {
+        "category": "Dining",
+        "leads": 24,
+        "converted": 6,
+        "conversion_pct": 24,
+        "sales_amount": 212826
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 20,
+        "converted": 4,
+        "conversion_pct": 19,
+        "sales_amount": 155432
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6095-2026-05",
+    "store_code": "6095",
+    "store_name": "HomeTown Visakhapatnam \u2013 CMR Central Mall",
+    "city": "Visakhapatnam",
+    "zone": "AP & TS",
+    "state": "Andhra Pradesh",
+    "manager_name": "K Suresh Babu",
+    "manager_id": "338092",
+    "period_key": "2026-05",
+    "total_footfall": 558,
+    "total_leads": 177,
+    "total_converted": 35,
+    "conversion_pct": 20,
+    "performance_status": "critical",
+    "sales_amount": 1708945,
+    "avg_order_value": 48827,
+    "category_breakdown": [
+      {
+        "category": "Home Decor",
+        "leads": 82,
+        "converted": 13,
+        "conversion_pct": 16,
+        "sales_amount": 567723
+      },
+      {
+        "category": "Mattress",
+        "leads": 50,
+        "converted": 8,
+        "conversion_pct": 17,
+        "sales_amount": 527968
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 23,
+        "converted": 4,
+        "conversion_pct": 16,
+        "sales_amount": 164724
+      },
+      {
+        "category": "Bedroom",
+        "leads": 22,
+        "converted": 3,
+        "conversion_pct": 13,
+        "sales_amount": 189747
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6063-2026-05",
+    "store_code": "6063",
+    "store_name": "HomeTown Nashik \u2013 City Center Mall",
+    "city": "Nashik",
+    "zone": "WEST",
+    "state": "Maharashtra",
+    "manager_name": "Vijay Patil",
+    "manager_id": "6063-mgr",
+    "period_key": "2026-05",
+    "total_footfall": 515,
+    "total_leads": 268,
+    "total_converted": 86,
+    "conversion_pct": 32,
+    "performance_status": "good",
+    "sales_amount": 4584058,
+    "avg_order_value": 53303,
+    "category_breakdown": [
+      {
+        "category": "Sofa & Sectional",
+        "leads": 83,
+        "converted": 23,
+        "conversion_pct": 28,
+        "sales_amount": 1091695
+      },
+      {
+        "category": "Dining",
+        "leads": 88,
+        "converted": 32,
+        "conversion_pct": 36,
+        "sales_amount": 1413952
+      },
+      {
+        "category": "Home Decor",
+        "leads": 33,
+        "converted": 9,
+        "conversion_pct": 27,
+        "sales_amount": 479286
+      },
+      {
+        "category": "Mattress",
+        "leads": 23,
+        "converted": 7,
+        "conversion_pct": 29,
+        "sales_amount": 279580
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 21,
+        "converted": 8,
+        "conversion_pct": 39,
+        "sales_amount": 331328
+      },
+      {
+        "category": "Bedroom",
+        "leads": 20,
+        "converted": 5,
+        "conversion_pct": 23,
+        "sales_amount": 179835
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6144-2026-05",
+    "store_code": "6144",
+    "store_name": "HomeTown Raipur \u2013 Lalganga Shopping Mall",
+    "city": "Raipur",
+    "zone": "EAST",
+    "state": "Chhattisgarh",
+    "manager_name": "Deepak Sharma",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 716,
+    "total_leads": 220,
+    "total_converted": 53,
+    "conversion_pct": 24,
+    "performance_status": "needs_push",
+    "sales_amount": 2719801,
+    "avg_order_value": 51317,
+    "category_breakdown": [
+      {
+        "category": "Bedroom",
+        "leads": 68,
+        "converted": 10,
+        "conversion_pct": 14,
+        "sales_amount": 605860
+      },
+      {
+        "category": "Mattress",
+        "leads": 53,
+        "converted": 15,
+        "conversion_pct": 28,
+        "sales_amount": 805410
+      },
+      {
+        "category": "Dining",
+        "leads": 47,
+        "converted": 17,
+        "conversion_pct": 36,
+        "sales_amount": 1137198
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 22,
+        "converted": 4,
+        "conversion_pct": 20,
+        "sales_amount": 217780
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 30,
+        "converted": 6,
+        "conversion_pct": 20,
+        "sales_amount": 232992
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6098-2026-05",
+    "store_code": "6098",
+    "store_name": "HomeTown Guwahati \u2013 Lachit Nagar",
+    "city": "Guwahati",
+    "zone": "EAST",
+    "state": "Assam",
+    "manager_name": "Bikash Das",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 704,
+    "total_leads": 298,
+    "total_converted": 60,
+    "conversion_pct": 20,
+    "performance_status": "critical",
+    "sales_amount": 2896560,
+    "avg_order_value": 48276,
+    "category_breakdown": [
+      {
+        "category": "Sofa & Sectional",
+        "leads": 238,
+        "converted": 62,
+        "conversion_pct": 26,
+        "sales_amount": 2809654
+      },
+      {
+        "category": "Home Decor",
+        "leads": 20,
+        "converted": 5,
+        "conversion_pct": 26,
+        "sales_amount": 201250
+      },
+      {
+        "category": "Bedroom",
+        "leads": 20,
+        "converted": 2,
+        "conversion_pct": 12,
+        "sales_amount": 78906
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 20,
+        "converted": 6,
+        "conversion_pct": 31,
+        "sales_amount": 302484
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6501-2026-05",
+    "store_code": "6501",
+    "store_name": "HomeTown Ahmedabad \u2013 Acropolis Mall",
+    "city": "Ahmedabad",
+    "zone": "GUJARAT",
+    "state": "Gujarat",
+    "manager_name": "Nishant Patel",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 649,
+    "total_leads": 190,
+    "total_converted": 70,
+    "conversion_pct": 37,
+    "performance_status": "excellent",
+    "sales_amount": 3224690,
+    "avg_order_value": 46067,
+    "category_breakdown": [
+      {
+        "category": "Home Decor",
+        "leads": 46,
+        "converted": 22,
+        "conversion_pct": 48,
+        "sales_amount": 1222980
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 35,
+        "converted": 12,
+        "conversion_pct": 35,
+        "sales_amount": 731256
+      },
+      {
+        "category": "Dining",
+        "leads": 24,
+        "converted": 12,
+        "conversion_pct": 48,
+        "sales_amount": 655920
+      },
+      {
+        "category": "Mattress",
+        "leads": 34,
+        "converted": 13,
+        "conversion_pct": 37,
+        "sales_amount": 516802
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 20,
+        "converted": 8,
+        "conversion_pct": 41,
+        "sales_amount": 332416
+      },
+      {
+        "category": "Bedroom",
+        "leads": 31,
+        "converted": 9,
+        "conversion_pct": 29,
+        "sales_amount": 440721
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "conv-6068-2026-05",
+    "store_code": "6068",
+    "store_name": "HomeTown Aurangabad \u2013 Prozone Mall",
+    "city": "Aurangabad",
+    "zone": "WEST",
+    "state": "Maharashtra",
+    "manager_name": "Vikram Soni",
+    "manager_id": "",
+    "period_key": "2026-05",
+    "total_footfall": 481,
+    "total_leads": 227,
+    "total_converted": 52,
+    "conversion_pct": 23,
+    "performance_status": "needs_push",
+    "sales_amount": 2570672,
+    "avg_order_value": 49436,
+    "category_breakdown": [
+      {
+        "category": "Mattress",
+        "leads": 132,
+        "converted": 40,
+        "conversion_pct": 30,
+        "sales_amount": 2193000
+      },
+      {
+        "category": "Modular Kitchen",
+        "leads": 53,
+        "converted": 7,
+        "conversion_pct": 13,
+        "sales_amount": 382340
+      },
+      {
+        "category": "Home Decor",
+        "leads": 22,
+        "converted": 4,
+        "conversion_pct": 16,
+        "sales_amount": 175200
+      },
+      {
+        "category": "Sofa & Sectional",
+        "leads": 20,
+        "converted": 4,
+        "conversion_pct": 21,
+        "sales_amount": 170256
+      }
+    ],
+    "data_source": "seeded",
+    "created_at": "2026-05-29T10:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  }
+]

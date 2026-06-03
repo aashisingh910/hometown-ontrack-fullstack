@@ -1,0 +1,14 @@
+[
+  { "userId": "usr_s_022508", "courseId": "course_001", "courseTitle": "POS and Billing Process", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-05-01", "completedAt": "2026-05-10" },
+  { "userId": "usr_s_022508", "courseId": "course_002", "courseTitle": "Customer Service Excellence", "completionPercentage": 75, "status": "IN_PROGRESS", "startedAt": "2026-05-15" },
+  { "userId": "usr_s_036623", "courseId": "course_003", "courseTitle": "Homeware Styling Guide", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-04-01", "completedAt": "2026-04-15" },
+  { "userId": "usr_s_036623", "courseId": "course_004", "courseTitle": "HomeTown Brand Induction", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-03-01", "completedAt": "2026-03-07" },
+  { "userId": "usr_s_056717", "courseId": "course_005", "courseTitle": "Furniture Product Knowledge", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-04-01", "completedAt": "2026-04-20" },
+  { "userId": "usr_s_056717", "courseId": "course_006", "courseTitle": "Sofa Selling Masterclass", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-05-01", "completedAt": "2026-05-12" },
+  { "userId": "usr_s_058807", "courseId": "course_005", "courseTitle": "Furniture Product Knowledge", "completionPercentage": 40, "status": "IN_PROGRESS", "startedAt": "2026-05-20" },
+  { "userId": "usr_s_066834", "courseId": "course_005", "courseTitle": "Furniture Product Knowledge", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-03-15", "completedAt": "2026-04-01" },
+  { "userId": "usr_s_066834", "courseId": "course_007", "courseTitle": "Visual Merchandising Standards", "completionPercentage": 80, "status": "IN_PROGRESS", "startedAt": "2026-05-10" },
+  { "userId": "usr_s_278356", "courseId": "course_003", "courseTitle": "Homeware Styling Guide", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-03-01", "completedAt": "2026-03-20" },
+  { "userId": "usr_s_281784", "courseId": "course_003", "courseTitle": "Homeware Styling Guide", "completionPercentage": 60, "status": "IN_PROGRESS", "startedAt": "2026-05-25" },
+  { "userId": "usr_s_310281", "courseId": "course_001", "courseTitle": "POS and Billing Process", "completionPercentage": 100, "status": "COMPLETED", "startedAt": "2026-04-10", "completedAt": "2026-04-18" }
+]

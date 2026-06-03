@@ -1,0 +1,132 @@
+[
+  {
+    "id": "uperm-047999",
+    "employee_code": "047999",
+    "user_id": "user-047999",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-075770",
+    "employee_code": "075770",
+    "user_id": "user-075770",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-310555",
+    "employee_code": "310555",
+    "user_id": "user-310555",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-322951",
+    "employee_code": "322951",
+    "user_id": "user-322951",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-338092",
+    "employee_code": "338092",
+    "user_id": "user-338092",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-358324",
+    "employee_code": "358324",
+    "user_id": "user-358324",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-552963",
+    "employee_code": "552963",
+    "user_id": "user-552963",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-700429",
+    "employee_code": "700429",
+    "user_id": "user-700429",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-700438",
+    "employee_code": "700438",
+    "user_id": "user-700438",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "id": "uperm-700447",
+    "employee_code": "700447",
+    "user_id": "user-700447",
+    "role_key": "MANAGER",
+    "extra_permissions": [
+      "reports:view",
+      "reports:export",
+      "audit_logs:view"
+    ],
+    "revoked_permissions": [],
+    "updated_at": "2026-05-29T10:00:00"
+  }
+]

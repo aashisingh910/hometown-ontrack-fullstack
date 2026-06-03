@@ -1,0 +1,67 @@
+[
+  {
+    "snapshot_id": "ins-may26-001",
+    "snapshot_date": "2026-05-29",
+    "period_id": "2026-05",
+    "type": "monthly_summary",
+    "title": "May 2026 – Mid-Month Performance Snapshot",
+    "data": {
+      "total_target": 126000000,
+      "total_achieved": 108490000,
+      "achievement_pct": 86.1,
+      "stores_above_90pct": 4,
+      "stores_below_75pct": 4,
+      "top_store": "HomeTown Pune – Seasons Mall Hadapsar",
+      "bottom_store": "HomeTown Guwahati – Lachit Nagar",
+      "days_remaining": 2,
+      "projected_month_close": 92.0
+    },
+    "data_source": "seeded"
+  },
+  {
+    "snapshot_id": "ins-may26-002",
+    "snapshot_date": "2026-05-29",
+    "period_id": "2026-05",
+    "type": "zone_summary",
+    "title": "May 2026 – Zone-wise Performance",
+    "data": {
+      "EAST": {
+        "stores": 7,
+        "avg_achievement": 85.0
+      },
+      "WEST": {
+        "stores": 4,
+        "avg_achievement": 88.8
+      },
+      "NORTH": {
+        "stores": 1,
+        "avg_achievement": 82.0
+      },
+      "AP_TS": {
+        "stores": 1,
+        "avg_achievement": 80.0
+      },
+      "GUJARAT": {
+        "stores": 1,
+        "avg_achievement": 73.0
+      }
+    },
+    "data_source": "seeded"
+  },
+  {
+    "snapshot_id": "ins-may26-003",
+    "snapshot_date": "2026-05-29",
+    "period_id": "2026-05",
+    "type": "workforce_summary",
+    "title": "May 2026 – Workforce Overview",
+    "data": {
+      "total_employees": 181,
+      "total_stores": 14,
+      "floor_staff": 81,
+      "support_staff": 100,
+      "employees_on_target": 42,
+      "employees_at_risk": 18
+    },
+    "data_source": "seeded"
+  }
+]

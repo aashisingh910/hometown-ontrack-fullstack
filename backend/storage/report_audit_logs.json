@@ -1,0 +1,22 @@
+[
+  {
+    "log_id": "rlog-001",
+    "report_id": "rpt-001",
+    "generated_by": "admin-001",
+    "generated_at": "2026-05-29T10:00:00",
+    "period": "2026-05",
+    "format": "pdf",
+    "status": "generated",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "rlog-002",
+    "report_id": "rpt-004",
+    "generated_by": "finance-admin",
+    "generated_at": "2026-05-05T09:00:00",
+    "period": "2026-04",
+    "format": "excel",
+    "status": "generated",
+    "data_source": "seeded"
+  }
+]

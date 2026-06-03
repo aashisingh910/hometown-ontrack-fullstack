@@ -1,0 +1,12 @@
+[
+  { "userId": "usr_s_022508", "storeId": "store_6352", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 480, "sessions": [{ "checkInTime": "2026-06-02T04:32:00Z", "checkOutTime": "2026-06-02T12:30:00Z" }] },
+  { "userId": "usr_s_026568", "storeId": "store_6352", "date": "2026-06-02", "status": "LATE", "totalWorkingMinutes": 420, "sessions": [{ "checkInTime": "2026-06-02T05:15:00Z", "lateReason": "Traffic jam" }] },
+  { "userId": "usr_s_036623", "storeId": "store_6352", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 480, "sessions": [{ "checkInTime": "2026-06-02T04:30:00Z", "checkOutTime": "2026-06-02T12:30:00Z" }] },
+  { "userId": "usr_s_056717", "storeId": "store_6140", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 500, "sessions": [{ "checkInTime": "2026-06-02T04:25:00Z", "checkOutTime": "2026-06-02T12:45:00Z" }] },
+  { "userId": "usr_s_058807", "storeId": "store_6357", "date": "2026-06-02", "status": "ABSENT", "totalWorkingMinutes": 0, "sessions": [] },
+  { "userId": "usr_s_066834", "storeId": "store_6357", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 460, "sessions": [{ "checkInTime": "2026-06-02T04:35:00Z", "checkOutTime": "2026-06-02T12:15:00Z" }] },
+  { "userId": "usr_s_072222", "storeId": "store_6346", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 480, "sessions": [{ "checkInTime": "2026-06-02T04:28:00Z" }] },
+  { "userId": "usr_s_278356", "storeId": "store_6140", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 490, "sessions": [{ "checkInTime": "2026-06-02T04:20:00Z" }] },
+  { "userId": "usr_s_281784", "storeId": "store_6357", "date": "2026-06-02", "status": "HALF_DAY", "totalWorkingMinutes": 240, "sessions": [{ "checkInTime": "2026-06-02T04:30:00Z", "checkOutTime": "2026-06-02T08:30:00Z" }] },
+  { "userId": "usr_s_310281", "storeId": "store_6346", "date": "2026-06-02", "status": "PRESENT", "totalWorkingMinutes": 480, "sessions": [{ "checkInTime": "2026-06-02T04:30:00Z" }] }
+]

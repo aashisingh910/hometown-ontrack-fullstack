@@ -1,0 +1,26 @@
+[
+  {
+    "id": "notif-3df88d290d7c",
+    "recipient_id": "staff-ht-6547",
+    "recipient_role": "STAFF",
+    "module": "TARGET",
+    "title": "Your target has been updated by Head Office",
+    "message": "Your target for May 2026 has been updated to ₹65.",
+    "note": "updated",
+    "target_id": "emp-target-HT-6547-2026-05",
+    "read": false,
+    "created_at": "2026-05-27T18:51:29.544392"
+  },
+  {
+    "id": "notif-e7e3ece7ff35",
+    "recipient_id": "manager-6501",
+    "recipient_role": "MANAGER",
+    "module": "TARGET",
+    "title": "Palak Singh's target updated by Head Office",
+    "message": "Palak Singh's target for May 2026 has been updated to ₹65.",
+    "note": "updated",
+    "target_id": "emp-target-HT-6547-2026-05",
+    "read": false,
+    "created_at": "2026-05-27T18:51:29.567602"
+  }
+]

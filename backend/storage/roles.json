@@ -1,0 +1,149 @@
+[
+  {
+    "role_id": "super_admin",
+    "display_name": "Super Admin",
+    "description": "Full system access",
+    "level": 0,
+    "is_system": true
+  },
+  {
+    "role_id": "admin",
+    "display_name": "Admin",
+    "description": "Head office admin with national view",
+    "level": 1,
+    "is_system": true
+  },
+  {
+    "role_id": "regional_manager",
+    "display_name": "Regional Manager",
+    "description": "Oversees multiple stores in a region",
+    "level": 2,
+    "is_system": false
+  },
+  {
+    "role_id": "store_manager",
+    "display_name": "Store Manager (Store Karta)",
+    "description": "Manages all operations of a single store",
+    "level": 3,
+    "is_system": false
+  },
+  {
+    "role_id": "assistant_store_manager",
+    "display_name": "Assistant Store Manager",
+    "description": "Supports Store Karta, acts in absence",
+    "level": 4,
+    "is_system": false
+  },
+  {
+    "role_id": "department_manager",
+    "display_name": "Department Manager",
+    "description": "Manages a product department within a store",
+    "level": 5,
+    "is_system": false
+  },
+  {
+    "role_id": "assistant_department_manager",
+    "display_name": "Assistant Department Manager",
+    "description": "Supports Department Manager",
+    "level": 6,
+    "is_system": false
+  },
+  {
+    "role_id": "head_cashier",
+    "display_name": "Head Cashier",
+    "description": "Leads cashier team, manages billing operations",
+    "level": 5,
+    "is_system": false
+  },
+  {
+    "role_id": "warehouse_manager",
+    "display_name": "Warehouse Manager",
+    "description": "Manages supply chain and warehouse operations",
+    "level": 5,
+    "is_system": false
+  },
+  {
+    "role_id": "senior_designer",
+    "display_name": "Senior Designer",
+    "description": "Leads design studio, handles complex consultations",
+    "level": 6,
+    "is_system": false
+  },
+  {
+    "role_id": "senior_product_expert",
+    "display_name": "Senior Product Expert",
+    "description": "Expert salesperson, mentors product experts",
+    "level": 7,
+    "is_system": false
+  },
+  {
+    "role_id": "senior_fitter",
+    "display_name": "Senior Fitter",
+    "description": "Expert fitter, handles complex installations",
+    "level": 7,
+    "is_system": false
+  },
+  {
+    "role_id": "product_expert",
+    "display_name": "Product Expert",
+    "description": "Frontline sales staff for product categories",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "designer",
+    "display_name": "Designer",
+    "description": "Provides design consultation to customers",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "fitter",
+    "display_name": "Fitter",
+    "description": "Handles furniture assembly and installation",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "cashier",
+    "display_name": "Cashier",
+    "description": "Handles billing and payments",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "site_supervisor",
+    "display_name": "Site Supervisor",
+    "description": "Supervises site/installation activities",
+    "level": 7,
+    "is_system": false
+  },
+  {
+    "role_id": "logistics",
+    "display_name": "Logistics Executive",
+    "description": "Handles delivery, dispatch, and logistics",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "customer_service",
+    "display_name": "Customer Service Executive",
+    "description": "Handles customer complaints and after-sales",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "visual_merchandising",
+    "display_name": "Visual Merchandising Exec",
+    "description": "Manages store display and visual standards",
+    "level": 8,
+    "is_system": false
+  },
+  {
+    "role_id": "maintenance",
+    "display_name": "Maintenance Executive",
+    "description": "Handles store maintenance and facilities",
+    "level": 8,
+    "is_system": false
+  }
+]

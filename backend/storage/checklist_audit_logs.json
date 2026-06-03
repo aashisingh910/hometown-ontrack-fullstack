@@ -1,0 +1,452 @@
+[
+  {
+    "log_id": "cllog-cl-022508-ctl-003-20260528",
+    "checklist_id": "cl-022508-ctl-003-20260528",
+    "employee_number": "022508",
+    "action": "checklist_completed",
+    "performed_by": "022508",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-026568-ctl-008-20260528",
+    "checklist_id": "cl-026568-ctl-008-20260528",
+    "employee_number": "026568",
+    "action": "checklist_completed",
+    "performed_by": "026568",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-036623-ctl-005-20260528",
+    "checklist_id": "cl-036623-ctl-005-20260528",
+    "employee_number": "036623",
+    "action": "checklist_completed",
+    "performed_by": "036623",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-036623-ctl-007-20260528",
+    "checklist_id": "cl-036623-ctl-007-20260528",
+    "employee_number": "036623",
+    "action": "checklist_completed",
+    "performed_by": "036623",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-050861-ctl-004-20260528",
+    "checklist_id": "cl-050861-ctl-004-20260528",
+    "employee_number": "050861",
+    "action": "checklist_completed",
+    "performed_by": "050861",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-056717-ctl-005-20260528",
+    "checklist_id": "cl-056717-ctl-005-20260528",
+    "employee_number": "056717",
+    "action": "checklist_completed",
+    "performed_by": "056717",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-056717-ctl-007-20260528",
+    "checklist_id": "cl-056717-ctl-007-20260528",
+    "employee_number": "056717",
+    "action": "checklist_completed",
+    "performed_by": "056717",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-058807-ctl-008-20260528",
+    "checklist_id": "cl-058807-ctl-008-20260528",
+    "employee_number": "058807",
+    "action": "checklist_completed",
+    "performed_by": "058807",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-066834-ctl-007-20260528",
+    "checklist_id": "cl-066834-ctl-007-20260528",
+    "employee_number": "066834",
+    "action": "checklist_completed",
+    "performed_by": "066834",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-067180-ctl-005-20260528",
+    "checklist_id": "cl-067180-ctl-005-20260528",
+    "employee_number": "067180",
+    "action": "checklist_completed",
+    "performed_by": "067180",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-067180-ctl-007-20260528",
+    "checklist_id": "cl-067180-ctl-007-20260528",
+    "employee_number": "067180",
+    "action": "checklist_completed",
+    "performed_by": "067180",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-067622-ctl-003-20260528",
+    "checklist_id": "cl-067622-ctl-003-20260528",
+    "employee_number": "067622",
+    "action": "checklist_completed",
+    "performed_by": "067622",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-071857-ctl-004-20260528",
+    "checklist_id": "cl-071857-ctl-004-20260528",
+    "employee_number": "071857",
+    "action": "checklist_completed",
+    "performed_by": "071857",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-072222-ctl-006-20260528",
+    "checklist_id": "cl-072222-ctl-006-20260528",
+    "employee_number": "072222",
+    "action": "checklist_completed",
+    "performed_by": "072222",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-072275-ctl-004-20260528",
+    "checklist_id": "cl-072275-ctl-004-20260528",
+    "employee_number": "072275",
+    "action": "checklist_completed",
+    "performed_by": "072275",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-074161-ctl-008-20260528",
+    "checklist_id": "cl-074161-ctl-008-20260528",
+    "employee_number": "074161",
+    "action": "checklist_completed",
+    "performed_by": "074161",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-075769-ctl-008-20260528",
+    "checklist_id": "cl-075769-ctl-008-20260528",
+    "employee_number": "075769",
+    "action": "checklist_completed",
+    "performed_by": "075769",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-075770-ctl-001-20260528",
+    "checklist_id": "cl-075770-ctl-001-20260528",
+    "employee_number": "075770",
+    "action": "checklist_completed",
+    "performed_by": "075770",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-075770-ctl-002-20260528",
+    "checklist_id": "cl-075770-ctl-002-20260528",
+    "employee_number": "075770",
+    "action": "checklist_completed",
+    "performed_by": "075770",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-182447-ctl-007-20260528",
+    "checklist_id": "cl-182447-ctl-007-20260528",
+    "employee_number": "182447",
+    "action": "checklist_completed",
+    "performed_by": "182447",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-186215-ctl-004-20260528",
+    "checklist_id": "cl-186215-ctl-004-20260528",
+    "employee_number": "186215",
+    "action": "checklist_completed",
+    "performed_by": "186215",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-262714-ctl-004-20260528",
+    "checklist_id": "cl-262714-ctl-004-20260528",
+    "employee_number": "262714",
+    "action": "checklist_completed",
+    "performed_by": "262714",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-271821-ctl-004-20260528",
+    "checklist_id": "cl-271821-ctl-004-20260528",
+    "employee_number": "271821",
+    "action": "checklist_completed",
+    "performed_by": "271821",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-274623-ctl-004-20260528",
+    "checklist_id": "cl-274623-ctl-004-20260528",
+    "employee_number": "274623",
+    "action": "checklist_completed",
+    "performed_by": "274623",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-277569-ctl-004-20260528",
+    "checklist_id": "cl-277569-ctl-004-20260528",
+    "employee_number": "277569",
+    "action": "checklist_completed",
+    "performed_by": "277569",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-278356-ctl-005-20260528",
+    "checklist_id": "cl-278356-ctl-005-20260528",
+    "employee_number": "278356",
+    "action": "checklist_completed",
+    "performed_by": "278356",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-278356-ctl-007-20260528",
+    "checklist_id": "cl-278356-ctl-007-20260528",
+    "employee_number": "278356",
+    "action": "checklist_completed",
+    "performed_by": "278356",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-281784-ctl-007-20260528",
+    "checklist_id": "cl-281784-ctl-007-20260528",
+    "employee_number": "281784",
+    "action": "checklist_completed",
+    "performed_by": "281784",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-286024-ctl-006-20260528",
+    "checklist_id": "cl-286024-ctl-006-20260528",
+    "employee_number": "286024",
+    "action": "checklist_completed",
+    "performed_by": "286024",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-310281-ctl-003-20260528",
+    "checklist_id": "cl-310281-ctl-003-20260528",
+    "employee_number": "310281",
+    "action": "checklist_completed",
+    "performed_by": "310281",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-310555-ctl-001-20260528",
+    "checklist_id": "cl-310555-ctl-001-20260528",
+    "employee_number": "310555",
+    "action": "checklist_completed",
+    "performed_by": "310555",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-310555-ctl-002-20260528",
+    "checklist_id": "cl-310555-ctl-002-20260528",
+    "employee_number": "310555",
+    "action": "checklist_completed",
+    "performed_by": "310555",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-315133-ctl-004-20260528",
+    "checklist_id": "cl-315133-ctl-004-20260528",
+    "employee_number": "315133",
+    "action": "checklist_completed",
+    "performed_by": "315133",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-318058-ctl-004-20260528",
+    "checklist_id": "cl-318058-ctl-004-20260528",
+    "employee_number": "318058",
+    "action": "checklist_completed",
+    "performed_by": "318058",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-318867-ctl-004-20260528",
+    "checklist_id": "cl-318867-ctl-004-20260528",
+    "employee_number": "318867",
+    "action": "checklist_completed",
+    "performed_by": "318867",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-319556-ctl-004-20260528",
+    "checklist_id": "cl-319556-ctl-004-20260528",
+    "employee_number": "319556",
+    "action": "checklist_completed",
+    "performed_by": "319556",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-322951-ctl-001-20260528",
+    "checklist_id": "cl-322951-ctl-001-20260528",
+    "employee_number": "322951",
+    "action": "checklist_completed",
+    "performed_by": "322951",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-322951-ctl-002-20260528",
+    "checklist_id": "cl-322951-ctl-002-20260528",
+    "employee_number": "322951",
+    "action": "checklist_completed",
+    "performed_by": "322951",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-337556-ctl-007-20260528",
+    "checklist_id": "cl-337556-ctl-007-20260528",
+    "employee_number": "337556",
+    "action": "checklist_completed",
+    "performed_by": "337556",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-338092-ctl-001-20260528",
+    "checklist_id": "cl-338092-ctl-001-20260528",
+    "employee_number": "338092",
+    "action": "checklist_completed",
+    "performed_by": "338092",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-338092-ctl-002-20260528",
+    "checklist_id": "cl-338092-ctl-002-20260528",
+    "employee_number": "338092",
+    "action": "checklist_completed",
+    "performed_by": "338092",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-338114-ctl-004-20260528",
+    "checklist_id": "cl-338114-ctl-004-20260528",
+    "employee_number": "338114",
+    "action": "checklist_completed",
+    "performed_by": "338114",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-348482-ctl-003-20260528",
+    "checklist_id": "cl-348482-ctl-003-20260528",
+    "employee_number": "348482",
+    "action": "checklist_completed",
+    "performed_by": "348482",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-349692-ctl-004-20260528",
+    "checklist_id": "cl-349692-ctl-004-20260528",
+    "employee_number": "349692",
+    "action": "checklist_completed",
+    "performed_by": "349692",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-355573-ctl-004-20260528",
+    "checklist_id": "cl-355573-ctl-004-20260528",
+    "employee_number": "355573",
+    "action": "checklist_completed",
+    "performed_by": "355573",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-358296-ctl-005-20260528",
+    "checklist_id": "cl-358296-ctl-005-20260528",
+    "employee_number": "358296",
+    "action": "checklist_completed",
+    "performed_by": "358296",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-358296-ctl-007-20260528",
+    "checklist_id": "cl-358296-ctl-007-20260528",
+    "employee_number": "358296",
+    "action": "checklist_completed",
+    "performed_by": "358296",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-358324-ctl-001-20260528",
+    "checklist_id": "cl-358324-ctl-001-20260528",
+    "employee_number": "358324",
+    "action": "checklist_completed",
+    "performed_by": "358324",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-358324-ctl-002-20260528",
+    "checklist_id": "cl-358324-ctl-002-20260528",
+    "employee_number": "358324",
+    "action": "checklist_completed",
+    "performed_by": "358324",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "cllog-cl-386956-ctl-004-20260528",
+    "checklist_id": "cl-386956-ctl-004-20260528",
+    "employee_number": "386956",
+    "action": "checklist_completed",
+    "performed_by": "386956",
+    "timestamp": "2026-05-28T20:30:00",
+    "data_source": "seeded"
+  }
+]

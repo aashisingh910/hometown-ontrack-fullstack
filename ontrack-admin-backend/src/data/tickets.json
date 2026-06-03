@@ -1,0 +1,7 @@
+[
+  { "id": "tkt_001", "title": "POS machine freezing at checkout", "description": "POS machine freezes during peak hours causing billing delays", "ticketType": "POS_ISSUE", "priority": "HIGH", "status": "IN_PROGRESS", "raisedBy": "usr_s_022508", "storeId": "store_6352" },
+  { "id": "tkt_002", "title": "Attendance correction request - 28 May", "description": "I was present but system shows absent due to network issue", "ticketType": "ATTENDANCE_ISSUE", "priority": "MEDIUM", "status": "OPEN", "raisedBy": "usr_s_026568", "storeId": "store_6352" },
+  { "id": "tkt_003", "title": "Sofa display rack broken", "description": "Sofa display rack in Section A is broken and needs maintenance", "ticketType": "STORE_MAINTENANCE", "priority": "MEDIUM", "status": "OPEN", "raisedBy": "usr_s_058807", "storeId": "store_6357" },
+  { "id": "tkt_004", "title": "Target sheet not updated", "description": "Monthly target for June not visible in app", "ticketType": "TARGET_ISSUE", "priority": "LOW", "status": "RESOLVED", "raisedBy": "usr_s_278356", "storeId": "store_6140" },
+  { "id": "tkt_005", "title": "Product availability - Fabric sofas", "description": "Fabric sofa 3-seater out of stock for 10 days, losing sales", "ticketType": "PRODUCT_AVAILABILITY", "priority": "URGENT", "status": "OPEN", "raisedBy": "usr_s_066834", "storeId": "store_6357" }
+]

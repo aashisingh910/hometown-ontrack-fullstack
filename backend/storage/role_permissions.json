@@ -1,0 +1,412 @@
+[
+  {
+    "role_id": "super_admin",
+    "permissions": [
+      "attendance:checkin",
+      "attendance:checkout",
+      "attendance:view_own",
+      "attendance:view_store",
+      "attendance:view_region",
+      "attendance:view_all",
+      "attendance:approve_correction",
+      "target:view_own",
+      "target:view_store",
+      "target:view_region",
+      "target:view_all",
+      "target:create",
+      "target:update",
+      "target:delete",
+      "target:import",
+      "incentive:view_own",
+      "incentive:view_store",
+      "incentive:view_all",
+      "incentive:approve",
+      "incentive:create",
+      "user:view_own",
+      "user:view_store",
+      "user:view_all",
+      "user:create",
+      "user:update",
+      "user:deactivate",
+      "course:view_assigned",
+      "course:view_all",
+      "course:create",
+      "course:assign",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:create",
+      "assignment:review",
+      "report:own",
+      "report:store",
+      "report:region",
+      "report:national",
+      "settings:view",
+      "settings:update",
+      "settings:stores"
+    ]
+  },
+  {
+    "role_id": "admin",
+    "permissions": [
+      "attendance:checkin",
+      "attendance:checkout",
+      "attendance:view_own",
+      "attendance:view_store",
+      "attendance:view_region",
+      "attendance:view_all",
+      "attendance:approve_correction",
+      "target:view_own",
+      "target:view_store",
+      "target:view_region",
+      "target:view_all",
+      "target:create",
+      "target:update",
+      "target:delete",
+      "target:import",
+      "incentive:view_own",
+      "incentive:view_store",
+      "incentive:view_all",
+      "incentive:approve",
+      "incentive:create",
+      "user:view_own",
+      "user:view_store",
+      "user:view_all",
+      "user:create",
+      "user:update",
+      "course:view_assigned",
+      "course:view_all",
+      "course:create",
+      "course:assign",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:create",
+      "assignment:review",
+      "report:own",
+      "report:store",
+      "report:region",
+      "report:national",
+      "settings:view",
+      "settings:stores"
+    ]
+  },
+  {
+    "role_id": "regional_manager",
+    "permissions": [
+      "attendance:view_region",
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_region",
+      "target:view_store",
+      "target:view_own",
+      "incentive:view_store",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "course:view_all",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:review",
+      "report:region",
+      "report:store",
+      "report:own",
+      "settings:view"
+    ]
+  },
+  {
+    "role_id": "store_manager",
+    "permissions": [
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "attendance:approve_correction",
+      "target:view_store",
+      "target:view_own",
+      "incentive:view_store",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "course:view_all",
+      "course:assign",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:create",
+      "assignment:review",
+      "report:store",
+      "report:own",
+      "settings:view"
+    ]
+  },
+  {
+    "role_id": "assistant_store_manager",
+    "permissions": [
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "attendance:approve_correction",
+      "target:view_store",
+      "target:view_own",
+      "incentive:view_store",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "course:view_all",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:review",
+      "report:store",
+      "report:own",
+      "settings:view"
+    ]
+  },
+  {
+    "role_id": "department_manager",
+    "permissions": [
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_store",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "course:view_all",
+      "assignment:view_own",
+      "assignment:submit",
+      "assignment:review",
+      "report:store",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "assistant_department_manager",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "head_cashier",
+    "permissions": [
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "warehouse_manager",
+    "permissions": [
+      "attendance:view_store",
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_store",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "senior_designer",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "senior_product_expert",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "senior_fitter",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "product_expert",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "fitter",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "designer",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "cashier",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "incentive:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "site_supervisor",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "logistics",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "customer_service",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "visual_merchandising",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "target:view_own",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  },
+  {
+    "role_id": "maintenance",
+    "permissions": [
+      "attendance:view_own",
+      "attendance:checkin",
+      "attendance:checkout",
+      "user:view_own",
+      "course:view_assigned",
+      "assignment:view_own",
+      "assignment:submit",
+      "report:own"
+    ]
+  }
+]

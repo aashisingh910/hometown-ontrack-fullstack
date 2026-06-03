@@ -1,0 +1,37 @@
+{
+  "source_rows": 91,
+  "unique_employee_codes_in_source": 89,
+  "locations": 12,
+  "staff_users_imported_clean_excluding_managers_and_duplicate_rows": 84,
+  "manager_target_rows_excluded_from_staff_import": 6,
+  "monthly_targets": 84,
+  "daily_targets": 2557,
+  "weekly_offs": 188,
+  "leaves": 27,
+  "employees_by_store_code": {
+    "6140": 5,
+    "6144": 8,
+    "6352": 7,
+    "6357": 8,
+    "6343": 4,
+    "6098": 12,
+    "6036": 9,
+    "6063": 6,
+    "6346": 8,
+    "6068": 6,
+    "6150": 4,
+    "6095": 7
+  },
+  "employees_by_department": {
+    "FURNITURE": 44,
+    "HOMEWARE": 32,
+    "OPERATIONS": 3,
+    "DESIGN STUDIO": 5
+  },
+  "review_flags_count": 1,
+  "employee_store_mapping_records": 84,
+  "manager_staff_groups": 12,
+  "all_staff_have_manager_id": true,
+  "all_staff_have_store_id": true,
+  "mapping_rule": "employee.store_code == manager.store_code == store.store_code numeric site code"
+}

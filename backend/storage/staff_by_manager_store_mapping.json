@@ -1,0 +1,1036 @@
+[
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "700222",
+    "manager_name": "Jyotiranjan Nayak",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "553128",
+      "700445"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "ADMINISTRATION",
+    "manager_employee_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700502"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "CUSTOMER SERVICE",
+    "manager_employee_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700487"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "546078"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "FURNITURE",
+    "manager_employee_number": "700448",
+    "manager_name": "Rathindra Nath Sarkar",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "507928",
+      "515665",
+      "515677",
+      "518943",
+      "524176",
+      "541336",
+      "700420",
+      "700442",
+      "700491"
+    ],
+    "staff_count": 9,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "HOMEWARE",
+    "manager_employee_number": "337556",
+    "manager_name": "Sukanta Rout",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "509431",
+      "553095",
+      "700486",
+      "700489"
+    ],
+    "staff_count": 4,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "OPERATIONS",
+    "manager_employee_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "store_name": "HomeTown Bhubaneswar – Janpath",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "551301"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6063",
+    "site_code": "6063",
+    "store_name": "HomeTown Nashik – City Center Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "700387",
+    "manager_name": "Pankaj Shashikant Raut",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6063",
+    "site_code": "6063",
+    "store_name": "HomeTown Nashik – City Center Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": "358324",
+    "manager_name": "Sudhir Salian",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "433905",
+      "700404",
+      "700503"
+    ],
+    "staff_count": 3,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6063",
+    "site_code": "6063",
+    "store_name": "HomeTown Nashik – City Center Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": "501360",
+    "manager_name": "Sunil Shivcharan Dhyani",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "526914"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6063",
+    "site_code": "6063",
+    "store_name": "HomeTown Nashik – City Center Mall",
+    "department": "OPERATIONS",
+    "manager_employee_number": "358324",
+    "manager_name": "Sudhir Salian",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6068",
+    "site_code": "6068",
+    "store_name": "HomeTown Aurangabad – Prozone Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "700412",
+    "manager_name": "Nitin Uttam Danke",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6068",
+    "site_code": "6068",
+    "store_name": "HomeTown Aurangabad – Prozone Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": "700415",
+    "manager_name": "Rohit Dinesh Tiwari",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "543777"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6068",
+    "site_code": "6068",
+    "store_name": "HomeTown Aurangabad – Prozone Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700416"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "410361",
+    "manager_name": "Reddi Ramu Naidu",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "550474"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "CUSTOMER SERVICE",
+    "manager_employee_number": "338092",
+    "manager_name": "Satyanarayana Reddy",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "526445"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "700399",
+    "manager_name": "Mantri Tirumaleswara Rao",
+    "manager_role": "senior_designer",
+    "staff_employee_numbers": [
+      "411331",
+      "700483"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": "338092",
+    "manager_name": "Satyanarayana Reddy",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "338114",
+      "422522",
+      "471107",
+      "548478",
+      "700499"
+    ],
+    "staff_count": 5,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": "358296",
+    "manager_name": "Meesala Papu Naidu",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "700490",
+      "700498"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "OPERATIONS",
+    "manager_employee_number": "338092",
+    "manager_name": "Satyanarayana Reddy",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "store_name": "HomeTown Visakhapatnam – CMR Central Mall",
+    "department": "VISUAL MERCHANDISING",
+    "manager_employee_number": "338092",
+    "manager_name": "Satyanarayana Reddy",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700015"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "550223",
+    "manager_name": "Rupam Sarma",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "421258",
+      "429600"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "ADMINISTRATION",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "431021"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "700447",
+    "manager_name": "Budhi Sinam",
+    "manager_role": "senior_designer",
+    "staff_employee_numbers": [
+      "700501"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "FURNITURE",
+    "manager_employee_number": "540867",
+    "manager_name": "Nakul Gogoi",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "416820",
+      "427336",
+      "429291",
+      "431409",
+      "433530",
+      "550842",
+      "700361",
+      "700365"
+    ],
+    "staff_count": 8,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "HOMEWARE",
+    "manager_employee_number": "700465",
+    "manager_name": "Bhaskar Jyoti Das",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "528297",
+      "700071",
+      "700500"
+    ],
+    "staff_count": 3,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6098",
+    "site_code": "6098",
+    "store_name": "HomeTown Guwahati – Lachit Nagar",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "460126",
+    "manager_name": "Partho Paul",
+    "manager_role": "warehouse_manager",
+    "staff_employee_numbers": [
+      "427271"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "700473",
+    "manager_name": "Gaurav Kumar",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "700391"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "ADMINISTRATION",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700389"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "CUSTOMER SERVICE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "522208"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "521693",
+      "549588"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "FURNITURE",
+    "manager_employee_number": "700297",
+    "manager_name": "Md Jiyauddin",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "262714",
+      "521681",
+      "522032",
+      "542876",
+      "543556",
+      "700430",
+      "700460"
+    ],
+    "staff_count": 7,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6139",
+    "site_code": "6139",
+    "store_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "department": "HOMEWARE",
+    "manager_employee_number": "700344",
+    "manager_name": "Prashant .",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "700421"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "047999",
+    "manager_name": "Ashok Kumar Yadav",
+    "manager_role": "regional_manager",
+    "staff_employee_numbers": [
+      "552882"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "552963",
+    "manager_name": "Ashutosh Arora",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "545719",
+      "700315"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "FURNITURE",
+    "manager_employee_number": "056717",
+    "manager_name": "Pradeep Kumar Singh",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "413651",
+      "476116",
+      "552815",
+      "553051",
+      "700417",
+      "700462"
+    ],
+    "staff_count": 6,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "HOMEWARE",
+    "manager_employee_number": "278356",
+    "manager_name": "Parul Saxena",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "OPERATIONS",
+    "manager_employee_number": "552963",
+    "manager_name": "Ashutosh Arora",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "store_name": "HomeTown Lucknow – Gomti Nagar",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "700436",
+    "manager_name": "Vibhav Tripathi",
+    "manager_role": "warehouse_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6144",
+    "site_code": "6144",
+    "store_name": "HomeTown Raipur – Lalganga Shopping Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700494"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6144",
+    "site_code": "6144",
+    "store_name": "HomeTown Raipur – Lalganga Shopping Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "315133",
+      "319556",
+      "388884",
+      "552230",
+      "700113"
+    ],
+    "staff_count": 5,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6144",
+    "site_code": "6144",
+    "store_name": "HomeTown Raipur – Lalganga Shopping Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "429871",
+      "552860",
+      "700435"
+    ],
+    "staff_count": 3,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6150",
+    "site_code": "6150",
+    "store_name": "HomeTown Pune – Seasons Mall Hadapsar",
+    "department": "FURNITURE",
+    "manager_employee_number": "700444",
+    "manager_name": "Sunil Kishor Mukare",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "355573",
+      "700400",
+      "700401",
+      "700457"
+    ],
+    "staff_count": 4,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6150",
+    "site_code": "6150",
+    "store_name": "HomeTown Pune – Seasons Mall Hadapsar",
+    "department": "HOMEWARE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700504"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6150",
+    "site_code": "6150",
+    "store_name": "HomeTown Pune – Seasons Mall Hadapsar",
+    "department": "OPERATIONS",
+    "manager_employee_number": "322951",
+    "manager_name": "Surendra Chaudhary",
+    "manager_role": "assistant_store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6150",
+    "site_code": "6150",
+    "store_name": "HomeTown Pune – Seasons Mall Hadapsar",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "457556",
+    "manager_name": "Vikas Awhale",
+    "manager_role": "warehouse_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6343",
+    "site_code": "6343",
+    "store_name": "HomeTown Nagpur – Wardha Road",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "700250",
+    "manager_name": "Shahazad Khan Madne",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6343",
+    "site_code": "6343",
+    "store_name": "HomeTown Nagpur – Wardha Road",
+    "department": "FURNITURE",
+    "manager_employee_number": "182447",
+    "manager_name": "Manoj Raut",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6343",
+    "site_code": "6343",
+    "store_name": "HomeTown Nagpur – Wardha Road",
+    "department": "HOMEWARE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700506"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "310281",
+    "manager_name": "Mukto Roy",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "348482"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "310555",
+    "manager_name": "Himansu Sekhar Nayak",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "277569",
+      "541039"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": "700282",
+    "manager_name": "Nikesh Chandra Rai",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "050861",
+      "274623",
+      "318867",
+      "397062",
+      "521082",
+      "541595"
+    ],
+    "staff_count": 6,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": "310555",
+    "manager_name": "Himansu Sekhar Nayak",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "552869",
+      "700410"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "OPERATIONS",
+    "manager_employee_number": "310555",
+    "manager_name": "Himansu Sekhar Nayak",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "store_name": "HomeTown Siliguri – Cosmos Mall",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "310555",
+    "manager_name": "Himansu Sekhar Nayak",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "072222"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "022508",
+    "manager_name": "Taleb Rahaman",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "553383",
+      "700443"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "700429",
+    "manager_name": "Sarbajit Dutta Gupta",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "549144",
+      "700028"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "FURNITURE",
+    "manager_employee_number": "067180",
+    "manager_name": "Sanjoy Saha",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "074161",
+      "075769",
+      "318058",
+      "349692",
+      "415803",
+      "431950",
+      "515091",
+      "515266",
+      "549068",
+      "700468"
+    ],
+    "staff_count": 10,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "HOMEWARE",
+    "manager_employee_number": "036623",
+    "manager_name": "Priya Ghosh",
+    "manager_role": "department_manager",
+    "staff_employee_numbers": [
+      "026568",
+      "700434",
+      "700441"
+    ],
+    "staff_count": 3,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "OPERATIONS",
+    "manager_employee_number": "700429",
+    "manager_name": "Sarbajit Dutta Gupta",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "186914"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "store_name": "HomeTown Kolkata – Homeland Bhavanipur",
+    "department": "SUPPLY CHAIN MANAGEMENT",
+    "manager_employee_number": "700429",
+    "manager_name": "Sarbajit Dutta Gupta",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "286024"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "store_name": "HomeTown Kolkata – DCN Mall",
+    "department": "ACCOUNT & FINANCE",
+    "manager_employee_number": "067622",
+    "manager_name": "Joy Das",
+    "manager_role": "head_cashier",
+    "staff_employee_numbers": [
+      "553382",
+      "700432"
+    ],
+    "staff_count": 2,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "store_name": "HomeTown Kolkata – DCN Mall",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": "700076",
+    "manager_name": "Soma Das",
+    "manager_role": "senior_designer",
+    "staff_employee_numbers": [
+      "446172"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "store_name": "HomeTown Kolkata – DCN Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": "066834",
+    "manager_name": "Biswajit Chowdhury",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "058807",
+      "071857",
+      "072275",
+      "186215",
+      "271821",
+      "419752",
+      "438205",
+      "516663"
+    ],
+    "staff_count": 8,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "store_name": "HomeTown Kolkata – DCN Mall",
+    "department": "HOMEWARE",
+    "manager_employee_number": "281784",
+    "manager_name": "Debabrata Chowdhury",
+    "manager_role": "assistant_department_manager",
+    "staff_employee_numbers": [
+      "552733",
+      "700406",
+      "700408"
+    ],
+    "staff_count": 3,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "store_name": "HomeTown Kolkata – DCN Mall",
+    "department": "OPERATIONS",
+    "manager_employee_number": "075770",
+    "manager_name": "Niladri Sanyal",
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [],
+    "staff_count": 0,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6501",
+    "site_code": "6501",
+    "store_name": "HomeTown Ahmedabad – Acropolis Mall",
+    "department": "DESIGN STUDIO",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "546735"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6501",
+    "site_code": "6501",
+    "store_name": "HomeTown Ahmedabad – Acropolis Mall",
+    "department": "FURNITURE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "700397"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  },
+  {
+    "store_id": "store-6508",
+    "site_code": "6508",
+    "store_name": "",
+    "department": "FURNITURE",
+    "manager_employee_number": null,
+    "manager_name": null,
+    "manager_role": "store_manager",
+    "staff_employee_numbers": [
+      "386956"
+    ],
+    "staff_count": 1,
+    "unmapped_staff": []
+  }
+]

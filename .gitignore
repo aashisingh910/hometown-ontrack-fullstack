@@ -1,0 +1,65 @@
+# Node modules (all subprojects)
+node_modules/
+**/node_modules/
+
+# Python virtual environments
+backend/venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.expo/
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Expo
+test/.expo/
+test/android/
+test/ios/
+
+# Python
+backend/storage/*.broken.json
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Large data (keep only key files)
+# backend/storage/ — keep all JSON data files
+
+# Lock files for subprojects are fine to include

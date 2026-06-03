@@ -1,0 +1,142 @@
+[
+  {
+    "plan_id": "cp-075770-2026-Q1",
+    "manager_number": "075770",
+    "manager_name": "Niladri Sanyal",
+    "store_id": "store-6357",
+    "site_code": "6357",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-310555-2026-Q1",
+    "manager_number": "310555",
+    "manager_name": "Himansu Sekhar Nayak",
+    "store_id": "store-6346",
+    "site_code": "6346",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-338092-2026-Q1",
+    "manager_number": "338092",
+    "manager_name": "Satyanarayana Reddy",
+    "store_id": "store-6095",
+    "site_code": "6095",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-358324-2026-Q1",
+    "manager_number": "358324",
+    "manager_name": "Sudhir Salian",
+    "store_id": "store-6063",
+    "site_code": "6063",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-552963-2026-Q1",
+    "manager_number": "552963",
+    "manager_name": "Ashutosh Arora",
+    "store_id": "store-6140",
+    "site_code": "6140",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-700429-2026-Q1",
+    "manager_number": "700429",
+    "manager_name": "Sarbajit Dutta Gupta",
+    "store_id": "store-6352",
+    "site_code": "6352",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  },
+  {
+    "plan_id": "cp-700438-2026-Q1",
+    "manager_number": "700438",
+    "manager_name": "Alok Ranjan Sahoo",
+    "store_id": "store-6036",
+    "site_code": "6036",
+    "quarter": "Q1-FY27",
+    "focus_areas": [
+      "Skill Assessment Rollout",
+      "Bottom Performer Coaching",
+      "Dream Target Activation"
+    ],
+    "team_size": 0,
+    "coaching_sessions_planned": 4,
+    "coaching_sessions_done": 0,
+    "status": "not_started",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master"
+  }
+]

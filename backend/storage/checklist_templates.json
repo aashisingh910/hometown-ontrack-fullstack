@@ -1,0 +1,131 @@
+[
+  {
+    "template_id": "ctl-001",
+    "title": "Store Opening Checklist",
+    "category": "Daily Operations",
+    "target_roles": [
+      "store_manager",
+      "assistant_store_manager"
+    ],
+    "frequency": "daily",
+    "description": "Ensure store is ready for opening by 10:00 AM",
+    "estimated_minutes": 20,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-002",
+    "title": "Store Closing Checklist",
+    "category": "Daily Operations",
+    "target_roles": [
+      "store_manager",
+      "assistant_store_manager"
+    ],
+    "frequency": "daily",
+    "description": "End-of-day shutdown and security checks",
+    "estimated_minutes": 25,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-003",
+    "title": "Cash Closure Checklist",
+    "category": "Finance",
+    "target_roles": [
+      "head_cashier",
+      "cashier"
+    ],
+    "frequency": "daily",
+    "description": "EOD cash, card and UPI reconciliation",
+    "estimated_minutes": 30,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-004",
+    "title": "Installation Quality Checklist",
+    "category": "Quality",
+    "target_roles": [
+      "fitter",
+      "senior_fitter",
+      "site_supervisor"
+    ],
+    "frequency": "per_job",
+    "description": "Quality sign-off before handover to customer",
+    "estimated_minutes": 15,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-005",
+    "title": "Display Setup Checklist",
+    "category": "Visual Merchandising",
+    "target_roles": [
+      "visual_merchandising",
+      "department_manager"
+    ],
+    "frequency": "weekly",
+    "description": "Planogram compliance and display freshness audit",
+    "estimated_minutes": 45,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-006",
+    "title": "Dispatch Readiness Checklist",
+    "category": "Logistics",
+    "target_roles": [
+      "warehouse_manager",
+      "logistics"
+    ],
+    "frequency": "daily",
+    "description": "Outbound shipment verification before dispatch",
+    "estimated_minutes": 20,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-007",
+    "title": "Floor Readiness Checklist",
+    "category": "Daily Operations",
+    "target_roles": [
+      "department_manager",
+      "assistant_department_manager"
+    ],
+    "frequency": "daily",
+    "description": "Floor display, staff briefing and product availability check",
+    "estimated_minutes": 15,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  },
+  {
+    "template_id": "ctl-008",
+    "title": "Customer Follow-up Checklist",
+    "category": "Sales",
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert"
+    ],
+    "frequency": "weekly",
+    "description": "Follow up on walk-in leads and pending decisions",
+    "estimated_minutes": 30,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00"
+  }
+]

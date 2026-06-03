@@ -1,0 +1,44 @@
+﻿[
+  {
+    "id": "tmpl-premium-gold",
+    "template_name": "Premium Gold",
+    "template_key": "premium_gold",
+    "description": "Gold bordered premium certificate for course completions",
+    "background_color": "#FFFDF8",
+    "border_color": "#C8A24A",
+    "heading_color": "#102B45",
+    "accent_color": "#6F4E37",
+    "logo_text": "HomeTown OnTrack",
+    "header_title": "Certificate of Achievement",
+    "footer_text": "This certificate is awarded in recognition of successful course completion.",
+    "status": "active"
+  },
+  {
+    "id": "tmpl-platinum",
+    "template_name": "Platinum Excellence",
+    "template_key": "platinum_excellence",
+    "description": "Platinum template for top performers and excellence awards",
+    "background_color": "#F0F4FF",
+    "border_color": "#C7D7FF",
+    "heading_color": "#3730A3",
+    "accent_color": "#1D4ED8",
+    "logo_text": "HomeTown OnTrack",
+    "header_title": "Certificate of Excellence",
+    "footer_text": "Awarded for outstanding performance and dedication.",
+    "status": "active"
+  },
+  {
+    "id": "tmpl-completion",
+    "template_name": "Course Completion",
+    "template_key": "course_completion",
+    "description": "Standard completion certificate for learning modules",
+    "background_color": "#F9FAFB",
+    "border_color": "#D1D5DB",
+    "heading_color": "#374151",
+    "accent_color": "#6B7280",
+    "logo_text": "HomeTown OnTrack",
+    "header_title": "Certificate of Completion",
+    "footer_text": "Awarded upon successful completion of training.",
+    "status": "active"
+  }
+]

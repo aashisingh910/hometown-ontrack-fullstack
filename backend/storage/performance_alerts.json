@@ -1,0 +1,208 @@
+[
+  {
+    "alert_id": "alert-0001",
+    "category": "data_quality",
+    "severity": "error",
+    "entity_type": "employee",
+    "entity_id": "386956",
+    "entity_name": "Amit Naskar",
+    "message": "Employee has invalid site_code 6508 — no matching store",
+    "details": {
+      "site_code": "6508",
+      "note": "Employee retained but unmapped"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0002",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6343",
+    "entity_name": "HomeTown Nagpur – Wardha Road",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6343"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0003",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6139",
+    "entity_name": "HomeTown Patna – Bhavya Iconic Tower",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6139"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0004",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6150",
+    "entity_name": "HomeTown Pune – Seasons Mall Hadapsar",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6150"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0005",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6144",
+    "entity_name": "HomeTown Raipur – Lalganga Shopping Mall",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6144"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0006",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6098",
+    "entity_name": "HomeTown Guwahati – Lachit Nagar",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6098"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0007",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6501",
+    "entity_name": "HomeTown Ahmedabad – Acropolis Mall",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6501"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0008",
+    "category": "staffing",
+    "severity": "critical",
+    "entity_type": "store",
+    "entity_id": "store-6068",
+    "entity_name": "HomeTown Aurangabad – Prozone Mall",
+    "message": "Store has no Store Karta (Store Manager) assigned",
+    "details": {
+      "site_code": "6068"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0009",
+    "category": "performance",
+    "severity": "warning",
+    "entity_type": "store",
+    "entity_id": "store-6357",
+    "entity_name": "HomeTown Kolkata – DCN Mall",
+    "message": "Store achievement at 73.0% — below threshold for May 2026",
+    "details": {
+      "achieved": 6935000,
+      "target": 9500000,
+      "days_remaining": 2
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0010",
+    "category": "performance",
+    "severity": "warning",
+    "entity_type": "store",
+    "entity_id": "store-6063",
+    "entity_name": "HomeTown Nashik – City Center Mall",
+    "message": "Store achievement at 73.0% — below threshold for May 2026",
+    "details": {
+      "achieved": 5475000,
+      "target": 7500000,
+      "days_remaining": 2
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0011",
+    "category": "performance",
+    "severity": "warning",
+    "entity_type": "store",
+    "entity_id": "store-6098",
+    "entity_name": "HomeTown Guwahati – Lachit Nagar",
+    "message": "Store achievement at 70.0% — below threshold for May 2026",
+    "details": {
+      "achieved": 4550000,
+      "target": 6500000,
+      "days_remaining": 2
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0012",
+    "category": "performance",
+    "severity": "warning",
+    "entity_type": "store",
+    "entity_id": "store-6501",
+    "entity_name": "HomeTown Ahmedabad – Acropolis Mall",
+    "message": "Store achievement at 73.0% — below threshold for May 2026",
+    "details": {
+      "achieved": 5110000,
+      "target": 7000000,
+      "days_remaining": 2
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "alert_id": "alert-0013",
+    "category": "learning",
+    "severity": "info",
+    "entity_type": "system",
+    "entity_id": "all",
+    "entity_name": "All Employees",
+    "message": "Skill matrix not yet assessed for all 181 employees",
+    "details": {
+      "assessed": 0,
+      "total": 181,
+      "note": "Pending Q1 FY27 review cycle"
+    },
+    "status": "open",
+    "created_at": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  }
+]

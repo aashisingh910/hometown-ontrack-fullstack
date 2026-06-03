@@ -1,0 +1,100 @@
+[
+  {
+    "id": "msm_6068",
+    "managerId": "mgr_6068",
+    "storeId": "store_6068",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6036",
+    "managerId": "mgr_6036",
+    "storeId": "store_6036",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6098",
+    "managerId": "mgr_6098",
+    "storeId": "store_6098",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6063",
+    "managerId": "mgr_6063",
+    "storeId": "store_6063",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6501",
+    "managerId": "mgr_6501",
+    "storeId": "store_6501",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6352",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6357",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6140",
+    "managerId": "mgr_6140",
+    "storeId": "store_6140",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6343",
+    "managerId": "mgr_6343",
+    "storeId": "store_6343",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6139",
+    "managerId": "mgr_6139",
+    "storeId": "store_6139",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6150",
+    "managerId": "mgr_6150",
+    "storeId": "store_6150",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6144",
+    "managerId": "mgr_6144",
+    "storeId": "store_6144",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6346",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  },
+  {
+    "id": "msm_6095",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "status": "ACTIVE",
+    "assignedFrom": "2026-01-01"
+  }
+]

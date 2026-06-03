@@ -1,0 +1,10 @@
+[
+  {
+    "employee_code": "386956",
+    "name": "Amit Naskar",
+    "type": "INVALID_SITE_CODE",
+    "field": "site_code",
+    "value": "6508",
+    "severity": "error"
+  }
+]

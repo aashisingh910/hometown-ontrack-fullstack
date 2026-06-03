@@ -1,0 +1,10 @@
+[
+  {
+    "id": "aaud-001",
+    "action": "bulk_assignment",
+    "total_assigned": 112,
+    "course": "all_active_courses",
+    "performed_by": "ADMIN-001",
+    "performed_at": "2026-05-29T10:00:00"
+  }
+]

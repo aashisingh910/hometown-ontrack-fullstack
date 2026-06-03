@@ -1,0 +1,333 @@
+[
+  {
+    "course_id": "course-001",
+    "title": "HomeTown Brand Induction",
+    "category": "Induction",
+    "target_departments": [
+      "ALL"
+    ],
+    "target_roles": [
+      "ALL"
+    ],
+    "description": "Brand values, store standards, service culture and HomeTown way of working",
+    "duration_hours": 4,
+    "modules_count": 4,
+    "lessons_count": 12,
+    "passing_score": 70,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 1,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-001"
+  },
+  {
+    "course_id": "course-002",
+    "title": "Furniture Sales Excellence",
+    "category": "Product Knowledge",
+    "target_departments": [
+      "FURNITURE"
+    ],
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert",
+      "department_manager",
+      "store_manager"
+    ],
+    "description": "Complete guide to furniture range \u00e2\u20ac\u201c sofas, beds, wardrobes, dining; selling techniques and upsell strategies",
+    "duration_hours": 6,
+    "modules_count": 6,
+    "lessons_count": 20,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-furniture-sales-excellence"
+  },
+  {
+    "course_id": "course-003",
+    "title": "Homeware Product Knowledge",
+    "category": "Product Knowledge",
+    "target_departments": [
+      "HOMEWARE"
+    ],
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert",
+      "department_manager"
+    ],
+    "description": "Cookware, d\u00c3\u00a9cor, lighting, furnishings, rugs and home accessories catalogue knowledge",
+    "duration_hours": 5,
+    "modules_count": 5,
+    "lessons_count": 16,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-homeware-upselling"
+  },
+  {
+    "course_id": "course-004",
+    "title": "Design Studio Consultation",
+    "category": "Skill Development",
+    "target_departments": [
+      "DESIGN STUDIO"
+    ],
+    "target_roles": [
+      "designer",
+      "senior_designer"
+    ],
+    "description": "Space planning, design consultation workflow, measurement, quotation and customer closure techniques",
+    "duration_hours": 8,
+    "modules_count": 6,
+    "lessons_count": 22,
+    "passing_score": 80,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-design-studio-consultation"
+  },
+  {
+    "course_id": "course-005",
+    "title": "Installation SOP",
+    "category": "Operations",
+    "target_departments": [
+      "FURNITURE"
+    ],
+    "target_roles": [
+      "fitter",
+      "senior_fitter",
+      "site_supervisor"
+    ],
+    "description": "Furniture assembly procedures, safety protocols, quality check and site handover standards",
+    "duration_hours": 5,
+    "modules_count": 5,
+    "lessons_count": 18,
+    "passing_score": 80,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-005"
+  },
+  {
+    "course_id": "course-006",
+    "title": "Cash Counter SOP",
+    "category": "Operations",
+    "target_departments": [
+      "ACCOUNT & FINANCE"
+    ],
+    "target_roles": [
+      "cashier",
+      "head_cashier"
+    ],
+    "description": "POS operations, cash handling, card/UPI reconciliation, end-of-day closure procedures",
+    "duration_hours": 3,
+    "modules_count": 4,
+    "lessons_count": 12,
+    "passing_score": 85,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-006"
+  },
+  {
+    "course_id": "course-007",
+    "title": "Logistics & Dispatch SOP",
+    "category": "Operations",
+    "target_departments": [
+      "SUPPLY CHAIN MANAGEMENT"
+    ],
+    "target_roles": [
+      "logistics",
+      "warehouse_manager"
+    ],
+    "description": "Inbound/outbound logistics, inventory tagging, dispatch checklists, last-mile coordination",
+    "duration_hours": 4,
+    "modules_count": 4,
+    "lessons_count": 14,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-007"
+  },
+  {
+    "course_id": "course-008",
+    "title": "Display Setup SOP",
+    "category": "Operations",
+    "target_departments": [
+      "VISUAL MERCHANDISING"
+    ],
+    "target_roles": [
+      "visual_merchandising"
+    ],
+    "description": "Planogram adherence, display standards, festive setup guidelines and audit procedures",
+    "duration_hours": 4,
+    "modules_count": 4,
+    "lessons_count": 13,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-008"
+  },
+  {
+    "course_id": "course-009",
+    "title": "Customer Handling Excellence",
+    "category": "Skill Development",
+    "target_departments": [
+      "CUSTOMER SERVICE",
+      "ALL"
+    ],
+    "target_roles": [
+      "customer_service",
+      "product_expert",
+      "senior_product_expert"
+    ],
+    "description": "Handling complaints, after-sales service, escalation matrix and CRM usage",
+    "duration_hours": 4,
+    "modules_count": 4,
+    "lessons_count": 14,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": false,
+    "sequence": 3,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-customer-delight"
+  },
+  {
+    "course_id": "course-010",
+    "title": "Store Operations Leadership",
+    "category": "Leadership",
+    "target_departments": [
+      "OPERATIONS",
+      "ALL"
+    ],
+    "target_roles": [
+      "store_manager",
+      "assistant_store_manager",
+      "regional_manager"
+    ],
+    "description": "Daily ops management, team briefings, performance reviews and escalation handling",
+    "duration_hours": 6,
+    "modules_count": 5,
+    "lessons_count": 18,
+    "passing_score": 75,
+    "certificate_enabled": true,
+    "is_mandatory": true,
+    "sequence": 2,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-store-opening-sop"
+  },
+  {
+    "course_id": "course-011",
+    "title": "Safety & Compliance",
+    "category": "Compliance",
+    "target_departments": [
+      "ALL"
+    ],
+    "target_roles": [
+      "ALL"
+    ],
+    "description": "Fire safety, evacuation, workplace safety norms and store compliance checklist",
+    "duration_hours": 2,
+    "modules_count": 3,
+    "lessons_count": 9,
+    "passing_score": 80,
+    "certificate_enabled": false,
+    "is_mandatory": true,
+    "sequence": 1,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-011"
+  },
+  {
+    "course_id": "course-012",
+    "title": "Upselling & Cross-Selling Masterclass",
+    "category": "Skill Development",
+    "target_departments": [
+      "FURNITURE",
+      "HOMEWARE"
+    ],
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert",
+      "department_manager"
+    ],
+    "description": "Identifying upsell triggers, warranty plans, home d\u00c3\u00a9cor add-ons and premium product recommendations",
+    "duration_hours": 3,
+    "modules_count": 3,
+    "lessons_count": 10,
+    "passing_score": 70,
+    "certificate_enabled": false,
+    "is_mandatory": false,
+    "sequence": 3,
+    "status": "published",
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "updated_at": "2026-05-29T10:00:00",
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "id": "course-homeware-upselling"
+  }
+]

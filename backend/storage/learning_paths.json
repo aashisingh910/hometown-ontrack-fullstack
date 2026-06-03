@@ -1,0 +1,168 @@
+[
+  {
+    "path_id": "lp-001",
+    "title": "New Joiner Foundation",
+    "description": "Mandatory induction and safety training for all new employees",
+    "target_roles": [
+      "ALL"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011"
+    ],
+    "completion_days": 7,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-002",
+    "title": "Furniture Sales Expert Path",
+    "description": "Full learning journey for furniture floor staff",
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert"
+    ],
+    "target_departments": [
+      "FURNITURE"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-002",
+      "course-012",
+      "course-009"
+    ],
+    "completion_days": 30,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-003",
+    "title": "Homeware Sales Expert Path",
+    "description": "Full learning journey for homeware floor staff",
+    "target_roles": [
+      "product_expert",
+      "senior_product_expert"
+    ],
+    "target_departments": [
+      "HOMEWARE"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-003",
+      "course-012",
+      "course-009"
+    ],
+    "completion_days": 30,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-004",
+    "title": "Design Studio Excellence",
+    "description": "Design consultant complete learning path",
+    "target_roles": [
+      "designer",
+      "senior_designer"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-004",
+      "course-002",
+      "course-003"
+    ],
+    "completion_days": 45,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-005",
+    "title": "Installation & Fitter Certification",
+    "description": "Fitter safety and quality certification path",
+    "target_roles": [
+      "fitter",
+      "senior_fitter",
+      "site_supervisor"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-005"
+    ],
+    "completion_days": 14,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-006",
+    "title": "Cash Counter Certification",
+    "description": "Billing and payment operations certification",
+    "target_roles": [
+      "cashier",
+      "head_cashier"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-006"
+    ],
+    "completion_days": 14,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-007",
+    "title": "Store Manager Leadership Path",
+    "description": "Leadership and operational excellence for store managers",
+    "target_roles": [
+      "store_manager",
+      "assistant_store_manager"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-010",
+      "course-002",
+      "course-003",
+      "course-009"
+    ],
+    "completion_days": 30,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "path_id": "lp-008",
+    "title": "Supply Chain & Logistics Path",
+    "description": "Warehouse and logistics operations path",
+    "target_roles": [
+      "warehouse_manager",
+      "logistics"
+    ],
+    "course_sequence": [
+      "course-001",
+      "course-011",
+      "course-007"
+    ],
+    "completion_days": 14,
+    "is_mandatory": true,
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  }
+]

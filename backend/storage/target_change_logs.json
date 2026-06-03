@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cl-784189261b",
+    "target_id": "emp-target-HT-6547-2026-05",
+    "target_scope": "STAFF",
+    "period_key": "2026-05",
+    "store_code": "6500",
+    "store_name": "HomeTown Ahmedabad – Acropolis Mall Thaltej",
+    "staff_id": "staff-ht-6547",
+    "staff_name": "Palak Singh",
+    "employee_code": "HT-6547",
+    "old_target_amount": 0.0,
+    "new_target_amount": 65.0,
+    "remark": "updated",
+    "changed_by": "admin-hometown-001",
+    "changed_by_role": "ADMIN",
+    "changed_at": "2026-05-27T18:51:29.527595"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "userId": "usr_s_022508", "storeId": "store_6352", "managerId": "usr_mgr_6352",
+    "skills": [
+      { "skillName": "POS Handling", "category": "Operations", "currentLevel": "EXPERT", "targetLevel": "EXPERT", "score": 95 },
+      { "skillName": "Cash Management", "category": "Finance", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 85 },
+      { "skillName": "Customer Service", "category": "Soft Skills", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 70 }
+    ],
+    "overallScore": 83, "status": "HIGH_PERFORMER"
+  },
+  {
+    "userId": "usr_s_036623", "storeId": "store_6352", "managerId": "usr_mgr_6352",
+    "skills": [
+      { "skillName": "Homeware Sales", "category": "Sales", "currentLevel": "EXPERT", "targetLevel": "EXPERT", "score": 92 },
+      { "skillName": "Team Management", "category": "Management", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 80 },
+      { "skillName": "Customer Handling", "category": "Soft Skills", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 85 }
+    ],
+    "overallScore": 86, "status": "HIGH_PERFORMER"
+  },
+  {
+    "userId": "usr_s_056717", "storeId": "store_6140", "managerId": "usr_mgr_6140",
+    "skills": [
+      { "skillName": "Furniture Sales", "category": "Sales", "currentLevel": "EXPERT", "targetLevel": "EXPERT", "score": 94 },
+      { "skillName": "Sofa Sales", "category": "Sales", "currentLevel": "EXPERT", "targetLevel": "EXPERT", "score": 90 },
+      { "skillName": "Visual Merchandising", "category": "Operations", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 78 }
+    ],
+    "overallScore": 87, "status": "HIGH_PERFORMER"
+  },
+  {
+    "userId": "usr_s_058807", "storeId": "store_6357", "managerId": "usr_mgr_6357",
+    "skills": [
+      { "skillName": "Furniture Sales", "category": "Sales", "currentLevel": "BEGINNER", "targetLevel": "INTERMEDIATE", "score": 45 },
+      { "skillName": "Customer Handling", "category": "Soft Skills", "currentLevel": "BEGINNER", "targetLevel": "INTERMEDIATE", "score": 50 }
+    ],
+    "overallScore": 47, "status": "NEEDS_TRAINING"
+  },
+  {
+    "userId": "usr_s_066834", "storeId": "store_6357", "managerId": "usr_mgr_6357",
+    "skills": [
+      { "skillName": "Furniture Sales", "category": "Sales", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 80 },
+      { "skillName": "Store Operations", "category": "Operations", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 68 },
+      { "skillName": "Customer Handling", "category": "Soft Skills", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 82 }
+    ],
+    "overallScore": 77, "status": "READY"
+  },
+  {
+    "userId": "usr_s_072222", "storeId": "store_6346", "managerId": "usr_mgr_6346",
+    "skills": [
+      { "skillName": "Logistics", "category": "SCM", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 60 },
+      { "skillName": "Inventory Management", "category": "SCM", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 62 }
+    ],
+    "overallScore": 61, "status": "IMPROVING"
+  },
+  {
+    "userId": "usr_s_278356", "storeId": "store_6140", "managerId": "usr_mgr_6140",
+    "skills": [
+      { "skillName": "Homeware Sales", "category": "Sales", "currentLevel": "EXPERT", "targetLevel": "EXPERT", "score": 95 },
+      { "skillName": "Kitchenware Sales", "category": "Sales", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 85 },
+      { "skillName": "Team Management", "category": "Management", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 82 }
+    ],
+    "overallScore": 87, "status": "HIGH_PERFORMER"
+  },
+  {
+    "userId": "usr_s_281784", "storeId": "store_6357", "managerId": "usr_mgr_6357",
+    "skills": [
+      { "skillName": "Homeware Sales", "category": "Sales", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 58 },
+      { "skillName": "Customer Handling", "category": "Soft Skills", "currentLevel": "INTERMEDIATE", "targetLevel": "ADVANCED", "score": 62 }
+    ],
+    "overallScore": 60, "status": "IMPROVING"
+  },
+  {
+    "userId": "usr_s_310281", "storeId": "store_6346", "managerId": "usr_mgr_6346",
+    "skills": [
+      { "skillName": "Cash Management", "category": "Finance", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 82 },
+      { "skillName": "POS Handling", "category": "Operations", "currentLevel": "ADVANCED", "targetLevel": "EXPERT", "score": 80 }
+    ],
+    "overallScore": 81, "status": "READY"
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "permission_id": "attendance:checkin",
+    "resource": "attendance",
+    "action": "checkin",
+    "description": "Mark attendance check-in"
+  },
+  {
+    "permission_id": "attendance:checkout",
+    "resource": "attendance",
+    "action": "checkout",
+    "description": "Mark attendance check-out"
+  },
+  {
+    "permission_id": "attendance:view_own",
+    "resource": "attendance",
+    "action": "view_own",
+    "description": "View own attendance history"
+  },
+  {
+    "permission_id": "attendance:view_store",
+    "resource": "attendance",
+    "action": "view_store",
+    "description": "View all attendance in store"
+  },
+  {
+    "permission_id": "attendance:view_region",
+    "resource": "attendance",
+    "action": "view_region",
+    "description": "View attendance across region"
+  },
+  {
+    "permission_id": "attendance:view_all",
+    "resource": "attendance",
+    "action": "view_all",
+    "description": "View national attendance"
+  },
+  {
+    "permission_id": "attendance:approve_correction",
+    "resource": "attendance",
+    "action": "approve_correction",
+    "description": "Approve attendance correction requests"
+  },
+  {
+    "permission_id": "target:view_own",
+    "resource": "target",
+    "action": "view_own",
+    "description": "View own targets"
+  },
+  {
+    "permission_id": "target:view_store",
+    "resource": "target",
+    "action": "view_store",
+    "description": "View store-level targets"
+  },
+  {
+    "permission_id": "target:view_region",
+    "resource": "target",
+    "action": "view_region",
+    "description": "View regional targets"
+  },
+  {
+    "permission_id": "target:view_all",
+    "resource": "target",
+    "action": "view_all",
+    "description": "View national target command center"
+  },
+  {
+    "permission_id": "target:create",
+    "resource": "target",
+    "action": "create",
+    "description": "Create targets"
+  },
+  {
+    "permission_id": "target:update",
+    "resource": "target",
+    "action": "update",
+    "description": "Update targets"
+  },
+  {
+    "permission_id": "target:delete",
+    "resource": "target",
+    "action": "delete",
+    "description": "Delete targets"
+  },
+  {
+    "permission_id": "target:import",
+    "resource": "target",
+    "action": "import",
+    "description": "Bulk import targets via Excel"
+  },
+  {
+    "permission_id": "incentive:view_own",
+    "resource": "incentive",
+    "action": "view_own",
+    "description": "View own incentive"
+  },
+  {
+    "permission_id": "incentive:view_store",
+    "resource": "incentive",
+    "action": "view_store",
+    "description": "View store incentives"
+  },
+  {
+    "permission_id": "incentive:view_all",
+    "resource": "incentive",
+    "action": "view_all",
+    "description": "View national incentive command center"
+  },
+  {
+    "permission_id": "incentive:approve",
+    "resource": "incentive",
+    "action": "approve",
+    "description": "Approve incentive payouts"
+  },
+  {
+    "permission_id": "incentive:create",
+    "resource": "incentive",
+    "action": "create",
+    "description": "Create incentive plans"
+  },
+  {
+    "permission_id": "user:view_own",
+    "resource": "user",
+    "action": "view_own",
+    "description": "View own profile"
+  },
+  {
+    "permission_id": "user:view_store",
+    "resource": "user",
+    "action": "view_store",
+    "description": "View store team profiles"
+  },
+  {
+    "permission_id": "user:view_all",
+    "resource": "user",
+    "action": "view_all",
+    "description": "View all users"
+  },
+  {
+    "permission_id": "user:create",
+    "resource": "user",
+    "action": "create",
+    "description": "Create users"
+  },
+  {
+    "permission_id": "user:update",
+    "resource": "user",
+    "action": "update",
+    "description": "Update user profiles"
+  },
+  {
+    "permission_id": "user:deactivate",
+    "resource": "user",
+    "action": "deactivate",
+    "description": "Deactivate users"
+  },
+  {
+    "permission_id": "course:view_assigned",
+    "resource": "course",
+    "action": "view_assigned",
+    "description": "View assigned courses"
+  },
+  {
+    "permission_id": "course:view_all",
+    "resource": "course",
+    "action": "view_all",
+    "description": "View all courses in catalog"
+  },
+  {
+    "permission_id": "course:create",
+    "resource": "course",
+    "action": "create",
+    "description": "Create courses"
+  },
+  {
+    "permission_id": "course:assign",
+    "resource": "course",
+    "action": "assign",
+    "description": "Assign courses to employees"
+  },
+  {
+    "permission_id": "assignment:view_own",
+    "resource": "assignment",
+    "action": "view_own",
+    "description": "View own assignments"
+  },
+  {
+    "permission_id": "assignment:submit",
+    "resource": "assignment",
+    "action": "submit",
+    "description": "Submit assignment responses"
+  },
+  {
+    "permission_id": "assignment:create",
+    "resource": "assignment",
+    "action": "create",
+    "description": "Create assignments"
+  },
+  {
+    "permission_id": "assignment:review",
+    "resource": "assignment",
+    "action": "review",
+    "description": "Review and grade submissions"
+  },
+  {
+    "permission_id": "report:own",
+    "resource": "report",
+    "action": "own",
+    "description": "Export own performance reports"
+  },
+  {
+    "permission_id": "report:store",
+    "resource": "report",
+    "action": "store",
+    "description": "Export store reports"
+  },
+  {
+    "permission_id": "report:region",
+    "resource": "report",
+    "action": "region",
+    "description": "Export regional reports"
+  },
+  {
+    "permission_id": "report:national",
+    "resource": "report",
+    "action": "national",
+    "description": "Export national reports"
+  },
+  {
+    "permission_id": "settings:view",
+    "resource": "settings",
+    "action": "view",
+    "description": "View app settings"
+  },
+  {
+    "permission_id": "settings:update",
+    "resource": "settings",
+    "action": "update",
+    "description": "Update app settings"
+  },
+  {
+    "permission_id": "settings:stores",
+    "resource": "settings",
+    "action": "stores",
+    "description": "Manage store configuration"
+  }
+]

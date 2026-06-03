@@ -1,0 +1,128 @@
+[
+  {
+    "report_id": "rpt-001",
+    "title": "Monthly Store Performance",
+    "type": "store",
+    "frequency": "monthly",
+    "formats": [
+      "pdf",
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-002",
+    "title": "Employee Target Achievement",
+    "type": "employee",
+    "frequency": "monthly",
+    "formats": [
+      "excel",
+      "csv"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-003",
+    "title": "Attendance Summary",
+    "type": "store",
+    "frequency": "monthly",
+    "formats": [
+      "pdf",
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-004",
+    "title": "Incentive Payout Register",
+    "type": "finance",
+    "frequency": "monthly",
+    "formats": [
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-005",
+    "title": "Course Completion Report",
+    "type": "learning",
+    "frequency": "monthly",
+    "formats": [
+      "pdf",
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-006",
+    "title": "Zone-wise Target Comparison",
+    "type": "region",
+    "frequency": "monthly",
+    "formats": [
+      "pdf"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-007",
+    "title": "At-Risk Stores Alert Report",
+    "type": "admin",
+    "frequency": "weekly",
+    "formats": [
+      "pdf"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-008",
+    "title": "Checklist Compliance Report",
+    "type": "operations",
+    "frequency": "weekly",
+    "formats": [
+      "pdf",
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-009",
+    "title": "Skill Matrix Assessment Report",
+    "type": "hr",
+    "frequency": "quarterly",
+    "formats": [
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "report_id": "rpt-010",
+    "title": "National KPI Dashboard Export",
+    "type": "admin",
+    "frequency": "monthly",
+    "formats": [
+      "pdf",
+      "excel"
+    ],
+    "created_by": "admin-001",
+    "created_at": "2026-04-01T00:00:00",
+    "data_source": "seeded"
+  }
+]

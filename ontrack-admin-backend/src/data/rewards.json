@@ -1,0 +1,8 @@
+[
+  { "title": "Star Performer - May 2026", "description": "Achieved 90% target in May", "rewardType": "BADGE", "points": 100, "badgeIcon": "star_performer", "assignedTo": "usr_s_036623", "issuedBy": "usr_mgr_6352", "issuedAt": "2026-06-01" },
+  { "title": "Best Attendance - Q1 2026", "description": "100% attendance for 3 months", "rewardType": "BADGE", "points": 150, "badgeIcon": "best_attendance", "assignedTo": "usr_s_022508", "issuedBy": "usr_mgr_6352", "issuedAt": "2026-04-05" },
+  { "title": "Top Sales - April 2026", "description": "Highest sofa sales in store", "rewardType": "POINTS", "points": 200, "assignedTo": "usr_s_056717", "issuedBy": "usr_mgr_6140", "issuedAt": "2026-05-01" },
+  { "title": "Learning Champion - Q1", "description": "Completed all 5 assigned courses", "rewardType": "CERTIFICATE", "points": 100, "assignedTo": "usr_s_278356", "issuedBy": "usr_mgr_6140", "issuedAt": "2026-04-10" },
+  { "title": "Customer Delight Award", "description": "Highest customer satisfaction score", "rewardType": "BADGE", "points": 120, "badgeIcon": "customer_delight", "assignedTo": "usr_s_066834", "issuedBy": "usr_mgr_6357", "issuedAt": "2026-05-15" },
+  { "title": "Team Player Award", "description": "Outstanding teamwork during festive season", "rewardType": "BADGE", "points": 80, "badgeIcon": "team_player", "assignedTo": "usr_s_310281", "issuedBy": "usr_mgr_6346", "issuedAt": "2026-04-20" }
+]

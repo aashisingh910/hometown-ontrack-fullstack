@@ -1,0 +1,44 @@
+[
+  {
+    "id": "report-download-incentive_report-20260526082221190158",
+    "report_type": "incentive_report",
+    "report_title": "Incentive Report",
+    "period_key": "2026-05",
+    "month": null,
+    "store_code": null,
+    "department": null,
+    "format": "json",
+    "downloaded_by": "admin-1",
+    "downloaded_by_name": "Admin",
+    "downloaded_at": "2026-05-26T08:22:21.190158",
+    "record_count": 84
+  },
+  {
+    "id": "report-download-attendance_report-20260526082221192450",
+    "report_type": "attendance_report",
+    "report_title": "Attendance Report",
+    "period_key": null,
+    "month": null,
+    "store_code": null,
+    "department": null,
+    "format": "json",
+    "downloaded_by": "admin-1",
+    "downloaded_by_name": "Admin",
+    "downloaded_at": "2026-05-26T08:22:21.192450",
+    "record_count": 86
+  },
+  {
+    "id": "report-download-store_conversion_report-20260526082221210852",
+    "report_type": "store_conversion_report",
+    "report_title": "Store Conversion Report",
+    "period_key": "2026-05",
+    "month": null,
+    "store_code": null,
+    "department": null,
+    "format": "json",
+    "downloaded_by": "admin-1",
+    "downloaded_by_name": "Admin",
+    "downloaded_at": "2026-05-26T08:22:21.210852",
+    "record_count": 12
+  }
+]

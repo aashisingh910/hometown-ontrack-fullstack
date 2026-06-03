@@ -1,0 +1,10 @@
+[
+  {
+    "id": "naud-001",
+    "action": "notice_published",
+    "notice_id": "notice-001",
+    "audience": "All Staff",
+    "performed_by": "ADMIN-001",
+    "performed_at": "2026-05-29T10:00:00"
+  }
+]

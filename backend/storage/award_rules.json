@@ -1,0 +1,62 @@
+[
+  {
+    "id": "award-rule-target-achiever",
+    "award_name": "Target Achiever",
+    "award_category": "target_award",
+    "description": "Awarded for achieving 100% or more monthly target.",
+    "criteria_type": "target_achievement",
+    "criteria_value": 100,
+    "badge_level": "gold",
+    "icon": "trophy",
+    "points": 100,
+    "status": "active"
+  },
+  {
+    "id": "award-rule-super-seller",
+    "award_name": "Super Seller",
+    "award_category": "sales_award",
+    "description": "Awarded for achieving 120% or more sales performance.",
+    "criteria_type": "target_achievement",
+    "criteria_value": 120,
+    "badge_level": "platinum",
+    "icon": "crown",
+    "points": 200,
+    "status": "active"
+  },
+  {
+    "id": "award-rule-attendance-star",
+    "award_name": "Attendance Star",
+    "award_category": "attendance_award",
+    "description": "Awarded for excellent attendance discipline.",
+    "criteria_type": "attendance_score",
+    "criteria_value": 95,
+    "badge_level": "silver",
+    "icon": "calendar-check",
+    "points": 75,
+    "status": "active"
+  },
+  {
+    "id": "award-rule-checklist-champion",
+    "award_name": "Checklist Champion",
+    "award_category": "checklist_award",
+    "description": "Awarded for excellent checklist completion.",
+    "criteria_type": "checklist_completion",
+    "criteria_value": 95,
+    "badge_level": "gold",
+    "icon": "check-circle",
+    "points": 100,
+    "status": "active"
+  },
+  {
+    "id": "award-rule-course-champion",
+    "award_name": "Course Champion",
+    "award_category": "learning_award",
+    "description": "Awarded for completing courses with high score.",
+    "criteria_type": "course_score",
+    "criteria_value": 90,
+    "badge_level": "gold",
+    "icon": "graduation-cap",
+    "points": 100,
+    "status": "active"
+  }
+]

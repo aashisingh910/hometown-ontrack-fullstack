@@ -1,0 +1,354 @@
+[
+  {
+    "id": "smsm_staff_022508",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_022508",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_026568",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_026568",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_036623",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_036623",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_047999",
+    "managerId": "mgr_6140",
+    "storeId": "store_6140",
+    "staffId": "staff_047999",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_050861",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "staffId": "staff_050861",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_056717",
+    "managerId": "mgr_6140",
+    "storeId": "store_6140",
+    "staffId": "staff_056717",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_058807",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_058807",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_066834",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_066834",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_067180",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_067180",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_067622",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_067622",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_071857",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_071857",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_072222",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "staffId": "staff_072222",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_072275",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_072275",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_074161",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_074161",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_278356",
+    "managerId": "mgr_6140",
+    "storeId": "store_6140",
+    "staffId": "staff_278356",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_281784",
+    "managerId": "mgr_6357",
+    "storeId": "store_6357",
+    "staffId": "staff_281784",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_310281",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "staffId": "staff_310281",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_186914",
+    "managerId": "mgr_6036",
+    "storeId": "store_6036",
+    "staffId": "staff_186914",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_182447",
+    "managerId": "mgr_6343",
+    "storeId": "store_6343",
+    "staffId": "staff_182447",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_rathindra_6036",
+    "managerId": "mgr_6036",
+    "storeId": "store_6036",
+    "staffId": "staff_rathindra_6036",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_kondapu_6095",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "staffId": "staff_kondapu_6095",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_nakul_6098",
+    "managerId": "mgr_6098",
+    "storeId": "store_6098",
+    "staffId": "staff_nakul_6098",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_nikesh_6346",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "staffId": "staff_nikesh_6346",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_suraj_6098",
+    "managerId": "mgr_6098",
+    "storeId": "store_6098",
+    "staffId": "staff_suraj_6098",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700001",
+    "managerId": "mgr_6068",
+    "storeId": "store_6068",
+    "staffId": "staff_700001",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700002",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "staffId": "staff_700002",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700003",
+    "managerId": "mgr_6140",
+    "storeId": "store_6140",
+    "staffId": "staff_700003",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700004",
+    "managerId": "mgr_6150",
+    "storeId": "store_6150",
+    "staffId": "staff_700004",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700005",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "staffId": "staff_700005",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700006",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_700006",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700007",
+    "managerId": "mgr_6068",
+    "storeId": "store_6068",
+    "staffId": "staff_700007",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700008",
+    "managerId": "mgr_6352",
+    "storeId": "store_6352",
+    "staffId": "staff_700008",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700009",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "staffId": "staff_700009",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700010",
+    "managerId": "mgr_6139",
+    "storeId": "store_6139",
+    "staffId": "staff_700010",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700011",
+    "managerId": "mgr_6139",
+    "storeId": "store_6139",
+    "staffId": "staff_700011",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700012",
+    "managerId": "mgr_6063",
+    "storeId": "store_6063",
+    "staffId": "staff_700012",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700013",
+    "managerId": "mgr_6098",
+    "storeId": "store_6098",
+    "staffId": "staff_700013",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700014",
+    "managerId": "mgr_6343",
+    "storeId": "store_6343",
+    "staffId": "staff_700014",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700015",
+    "managerId": "mgr_6068",
+    "storeId": "store_6068",
+    "staffId": "staff_700015",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700016",
+    "managerId": "mgr_6139",
+    "storeId": "store_6139",
+    "staffId": "staff_700016",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700017",
+    "managerId": "mgr_6095",
+    "storeId": "store_6095",
+    "staffId": "staff_700017",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700018",
+    "managerId": "mgr_6063",
+    "storeId": "store_6063",
+    "staffId": "staff_700018",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700019",
+    "managerId": "mgr_6346",
+    "storeId": "store_6346",
+    "staffId": "staff_700019",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "smsm_staff_700020",
+    "managerId": "mgr_6150",
+    "storeId": "store_6150",
+    "staffId": "staff_700020",
+    "assignedFrom": "2026-01-01",
+    "status": "ACTIVE"
+  }
+]

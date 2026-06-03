@@ -1,0 +1,54 @@
+[
+  {
+    "id": "role_admin",
+    "roleName": "ADMIN",
+    "description": "Head office admin with full system access",
+    "permissions": [
+      "users:read", "users:write", "users:delete",
+      "stores:read", "stores:write",
+      "attendance:read", "attendance:write", "attendance:approve",
+      "targets:read", "targets:write",
+      "courses:read", "courses:write",
+      "assignments:read", "assignments:write", "assignments:review",
+      "tickets:read", "tickets:write", "tickets:resolve",
+      "documents:read", "documents:write", "documents:approve",
+      "rewards:read", "rewards:write",
+      "reports:export",
+      "teams:read", "teams:write"
+    ],
+    "status": "ACTIVE"
+  },
+  {
+    "id": "role_manager",
+    "roleName": "MANAGER",
+    "description": "Store manager with team-level access",
+    "permissions": [
+      "users:read",
+      "stores:read",
+      "attendance:read", "attendance:approve",
+      "targets:read",
+      "courses:read",
+      "assignments:read", "assignments:review",
+      "tickets:read", "tickets:write",
+      "documents:read", "documents:approve",
+      "rewards:read", "rewards:write",
+      "teams:read"
+    ],
+    "status": "ACTIVE"
+  },
+  {
+    "id": "role_staff",
+    "roleName": "STAFF",
+    "description": "Store staff with self-service access",
+    "permissions": [
+      "attendance:create",
+      "targets:read",
+      "courses:read",
+      "assignments:read", "assignments:submit",
+      "tickets:write",
+      "documents:write",
+      "rewards:read"
+    ],
+    "status": "ACTIVE"
+  }
+]

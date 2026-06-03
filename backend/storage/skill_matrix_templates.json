@@ -1,0 +1,614 @@
+[
+  {
+    "template_id": "smt-product-expert",
+    "title": "Product Expert Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-pe-01",
+        "skill_name": "Product Knowledge",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-pe-02",
+        "skill_name": "Customer Handling",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-pe-03",
+        "skill_name": "Premium Selling",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-pe-04",
+        "skill_name": "Upselling",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-pe-05",
+        "skill_name": "CRM & Lead Tracking",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "product_expert"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-senior-product-expert",
+    "title": "Senior Product Expert Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-spe-01",
+        "skill_name": "Product Knowledge",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-spe-02",
+        "skill_name": "Customer Handling",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-spe-03",
+        "skill_name": "Premium Selling",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-spe-04",
+        "skill_name": "Team Mentoring",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-spe-05",
+        "skill_name": "Upselling",
+        "max_rating": 5,
+        "weight": 0.1
+      },
+      {
+        "skill_id": "sk-spe-06",
+        "skill_name": "Complaint Handling",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "senior_product_expert"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-fitter",
+    "title": "Fitter Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-ft-01",
+        "skill_name": "Installation Quality",
+        "max_rating": 5,
+        "weight": 0.35
+      },
+      {
+        "skill_id": "sk-ft-02",
+        "skill_name": "Site Safety",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-ft-03",
+        "skill_name": "Tool Handling",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-ft-04",
+        "skill_name": "Time Management",
+        "max_rating": 5,
+        "weight": 0.1
+      },
+      {
+        "skill_id": "sk-ft-05",
+        "skill_name": "Customer Communication",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "fitter"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-senior-fitter",
+    "title": "Senior Fitter Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-sft-01",
+        "skill_name": "Installation Quality",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-sft-02",
+        "skill_name": "Site Safety",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-sft-03",
+        "skill_name": "Team Supervision",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-sft-04",
+        "skill_name": "Tool Handling",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-sft-05",
+        "skill_name": "Quality Inspection",
+        "max_rating": 5,
+        "weight": 0.15
+      }
+    ],
+    "applicable_roles": [
+      "senior_fitter"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-designer",
+    "title": "Designer Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-ds-01",
+        "skill_name": "Design Consultation",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-ds-02",
+        "skill_name": "Measurement Accuracy",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-ds-03",
+        "skill_name": "Quotation Explanation",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-ds-04",
+        "skill_name": "Software Usage (AutoCAD)",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-ds-05",
+        "skill_name": "Customer Closure",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "designer"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-senior-designer",
+    "title": "Senior Designer Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-sds-01",
+        "skill_name": "Design Consultation",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-sds-02",
+        "skill_name": "Space Planning",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-sds-03",
+        "skill_name": "Quotation Accuracy",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-sds-04",
+        "skill_name": "Team Mentoring",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-sds-05",
+        "skill_name": "Customer Closure",
+        "max_rating": 5,
+        "weight": 0.1
+      },
+      {
+        "skill_id": "sk-sds-06",
+        "skill_name": "Revenue from Design",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "senior_designer"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-cashier",
+    "title": "Cashier Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-ca-01",
+        "skill_name": "Billing Accuracy",
+        "max_rating": 5,
+        "weight": 0.35
+      },
+      {
+        "skill_id": "sk-ca-02",
+        "skill_name": "Cash Handling",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-ca-03",
+        "skill_name": "POS Usage",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-ca-04",
+        "skill_name": "Customer Service",
+        "max_rating": 5,
+        "weight": 0.1
+      },
+      {
+        "skill_id": "sk-ca-05",
+        "skill_name": "Speed & Efficiency",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "cashier"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-head-cashier",
+    "title": "Head Cashier Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-hc-01",
+        "skill_name": "Cash Reconciliation",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-hc-02",
+        "skill_name": "Team Supervision",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-hc-03",
+        "skill_name": "POS Management",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-hc-04",
+        "skill_name": "Audit Readiness",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-hc-05",
+        "skill_name": "Discrepancy Handling",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "head_cashier"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-warehouse",
+    "title": "Warehouse Manager Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-wm-01",
+        "skill_name": "Dispatch Accuracy",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-wm-02",
+        "skill_name": "Delivery Coordination",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-wm-03",
+        "skill_name": "Inventory Management",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-wm-04",
+        "skill_name": "Team Management",
+        "max_rating": 5,
+        "weight": 0.2
+      }
+    ],
+    "applicable_roles": [
+      "warehouse_manager"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-logistics",
+    "title": "Logistics Executive Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-lg-01",
+        "skill_name": "Dispatch Accuracy",
+        "max_rating": 5,
+        "weight": 0.35
+      },
+      {
+        "skill_id": "sk-lg-02",
+        "skill_name": "Delivery Coordination",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-lg-03",
+        "skill_name": "Inventory Tagging",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-lg-04",
+        "skill_name": "Documentation",
+        "max_rating": 5,
+        "weight": 0.15
+      }
+    ],
+    "applicable_roles": [
+      "logistics"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-vm",
+    "title": "Visual Merchandising Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-vm-01",
+        "skill_name": "Display Quality",
+        "max_rating": 5,
+        "weight": 0.35
+      },
+      {
+        "skill_id": "sk-vm-02",
+        "skill_name": "Festive Setup",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-vm-03",
+        "skill_name": "Planogram Adherence",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-vm-04",
+        "skill_name": "Creative Arrangement",
+        "max_rating": 5,
+        "weight": 0.15
+      }
+    ],
+    "applicable_roles": [
+      "visual_merchandising"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-dept-manager",
+    "title": "Department Manager Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-dm-01",
+        "skill_name": "Sales Leadership",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-dm-02",
+        "skill_name": "Team Management",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-dm-03",
+        "skill_name": "Product Knowledge",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-dm-04",
+        "skill_name": "Target Achievement",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-dm-05",
+        "skill_name": "Conflict Resolution",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "department_manager"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-store-manager",
+    "title": "Store Manager Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-sm-01",
+        "skill_name": "Store P&L Management",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-sm-02",
+        "skill_name": "Team Leadership",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-sm-03",
+        "skill_name": "Customer Escalation",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-sm-04",
+        "skill_name": "Operational Excellence",
+        "max_rating": 5,
+        "weight": 0.15
+      },
+      {
+        "skill_id": "sk-sm-05",
+        "skill_name": "Compliance & Audit",
+        "max_rating": 5,
+        "weight": 0.1
+      },
+      {
+        "skill_id": "sk-sm-06",
+        "skill_name": "Inventory Management",
+        "max_rating": 5,
+        "weight": 0.1
+      }
+    ],
+    "applicable_roles": [
+      "store_manager"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-customer-service",
+    "title": "Customer Service Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-cs-01",
+        "skill_name": "Complaint Resolution",
+        "max_rating": 5,
+        "weight": 0.35
+      },
+      {
+        "skill_id": "sk-cs-02",
+        "skill_name": "Empathy & Communication",
+        "max_rating": 5,
+        "weight": 0.25
+      },
+      {
+        "skill_id": "sk-cs-03",
+        "skill_name": "After-Sales Knowledge",
+        "max_rating": 5,
+        "weight": 0.2
+      },
+      {
+        "skill_id": "sk-cs-04",
+        "skill_name": "Escalation Management",
+        "max_rating": 5,
+        "weight": 0.2
+      }
+    ],
+    "applicable_roles": [
+      "customer_service"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "template_id": "smt-default",
+    "title": "General Staff Skill Matrix",
+    "skills": [
+      {
+        "skill_id": "sk-gen-01",
+        "skill_name": "Job Knowledge",
+        "max_rating": 5,
+        "weight": 0.4
+      },
+      {
+        "skill_id": "sk-gen-02",
+        "skill_name": "Work Quality",
+        "max_rating": 5,
+        "weight": 0.3
+      },
+      {
+        "skill_id": "sk-gen-03",
+        "skill_name": "Team Cooperation",
+        "max_rating": 5,
+        "weight": 0.3
+      }
+    ],
+    "applicable_roles": [
+      "ALL"
+    ],
+    "data_source": "seeded",
+    "base_source": "real_employee_master",
+    "created_at": "2026-04-01T00:00:00"
+  }
+]

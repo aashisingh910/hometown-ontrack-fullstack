@@ -1,0 +1,8 @@
+[
+  { "assignmentId": "asgn_001", "userId": "usr_s_022508", "storeId": "store_6352", "textAnswer": "Completed display setup as per guidelines", "submittedAt": "2026-06-01", "status": "APPROVED", "reviewRemarks": "Well done" },
+  { "assignmentId": "asgn_002", "userId": "usr_s_036623", "storeId": "store_6352", "textAnswer": "Submitted visual merchandising checklist", "submittedAt": "2026-06-01", "status": "PENDING" },
+  { "assignmentId": "asgn_003", "userId": "usr_s_056717", "storeId": "store_6140", "textAnswer": "Product knowledge quiz completed", "submittedAt": "2026-05-30", "status": "APPROVED", "reviewRemarks": "Excellent work" },
+  { "assignmentId": "asgn_004", "userId": "usr_s_058807", "storeId": "store_6357", "textAnswer": null, "submittedAt": null, "status": "PENDING" },
+  { "assignmentId": "asgn_002", "userId": "usr_s_281784", "storeId": "store_6357", "textAnswer": "Homeware section update done", "submittedAt": "2026-06-02", "status": "PENDING" },
+  { "assignmentId": "asgn_005", "userId": "usr_s_310281", "storeId": "store_6346", "textAnswer": "Cash reconciliation report submitted", "submittedAt": "2026-06-01", "status": "APPROVED" }
+]

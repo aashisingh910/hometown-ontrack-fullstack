@@ -1,0 +1,466 @@
+[
+  {
+    "item_id": "ctl-001-item-01",
+    "template_id": "ctl-001",
+    "sequence": 1,
+    "item_text": "Lights and AC powered on",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-02",
+    "template_id": "ctl-001",
+    "sequence": 2,
+    "item_text": "Floor display properly arranged",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-03",
+    "template_id": "ctl-001",
+    "sequence": 3,
+    "item_text": "Price tags and signage in place",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-04",
+    "template_id": "ctl-001",
+    "sequence": 4,
+    "item_text": "POS terminals online",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-05",
+    "template_id": "ctl-001",
+    "sequence": 5,
+    "item_text": "Staff in uniform and at stations",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-06",
+    "template_id": "ctl-001",
+    "sequence": 6,
+    "item_text": "Security briefed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-07",
+    "template_id": "ctl-001",
+    "sequence": 7,
+    "item_text": "Housekeeping complete",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-001-item-08",
+    "template_id": "ctl-001",
+    "sequence": 8,
+    "item_text": "Stock replenished from backroom",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-01",
+    "template_id": "ctl-002",
+    "sequence": 1,
+    "item_text": "All staff accounted for checkout",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-02",
+    "template_id": "ctl-002",
+    "sequence": 2,
+    "item_text": "POS closed and reports generated",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-03",
+    "template_id": "ctl-002",
+    "sequence": 3,
+    "item_text": "Cash secured in safe",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-04",
+    "template_id": "ctl-002",
+    "sequence": 4,
+    "item_text": "Lights and AC turned off",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-05",
+    "template_id": "ctl-002",
+    "sequence": 5,
+    "item_text": "Security system armed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-06",
+    "template_id": "ctl-002",
+    "sequence": 6,
+    "item_text": "Unsold display items secured",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-07",
+    "template_id": "ctl-002",
+    "sequence": 7,
+    "item_text": "Tomorrow briefing notes shared",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-002-item-08",
+    "template_id": "ctl-002",
+    "sequence": 8,
+    "item_text": "CCTV check done",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-01",
+    "template_id": "ctl-003",
+    "sequence": 1,
+    "item_text": "Cash denominations counted",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-02",
+    "template_id": "ctl-003",
+    "sequence": 2,
+    "item_text": "Card terminal batch settled",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-03",
+    "template_id": "ctl-003",
+    "sequence": 3,
+    "item_text": "UPI settlement confirmed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-04",
+    "template_id": "ctl-003",
+    "sequence": 4,
+    "item_text": "Petty cash reconciled",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-05",
+    "template_id": "ctl-003",
+    "sequence": 5,
+    "item_text": "Denominations verified",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-06",
+    "template_id": "ctl-003",
+    "sequence": 6,
+    "item_text": "EOD report printed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-07",
+    "template_id": "ctl-003",
+    "sequence": 7,
+    "item_text": "Safe locked",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-003-item-08",
+    "template_id": "ctl-003",
+    "sequence": 8,
+    "item_text": "Discrepancy reported if any",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-01",
+    "template_id": "ctl-004",
+    "sequence": 1,
+    "item_text": "Assembly complete as per BOM",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-02",
+    "template_id": "ctl-004",
+    "sequence": 2,
+    "item_text": "All screws and fixtures tight",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-03",
+    "template_id": "ctl-004",
+    "sequence": 3,
+    "item_text": "Surface finish undamaged",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-04",
+    "template_id": "ctl-004",
+    "sequence": 4,
+    "item_text": "Functionality tested",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-05",
+    "template_id": "ctl-004",
+    "sequence": 5,
+    "item_text": "Site cleaned after installation",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-06",
+    "template_id": "ctl-004",
+    "sequence": 6,
+    "item_text": "Customer signature obtained",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-004-item-07",
+    "template_id": "ctl-004",
+    "sequence": 7,
+    "item_text": "Photos uploaded to system",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-01",
+    "template_id": "ctl-005",
+    "sequence": 1,
+    "item_text": "Planogram comparison done",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-02",
+    "template_id": "ctl-005",
+    "sequence": 2,
+    "item_text": "Damaged display items flagged",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-03",
+    "template_id": "ctl-005",
+    "sequence": 3,
+    "item_text": "Price tags visible and accurate",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-04",
+    "template_id": "ctl-005",
+    "sequence": 4,
+    "item_text": "Lighting adequate for display",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-05",
+    "template_id": "ctl-005",
+    "sequence": 5,
+    "item_text": "VM guidelines followed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-06",
+    "template_id": "ctl-005",
+    "sequence": 6,
+    "item_text": "Festive elements updated",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-005-item-07",
+    "template_id": "ctl-005",
+    "sequence": 7,
+    "item_text": "Photos captured for record",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-01",
+    "template_id": "ctl-006",
+    "sequence": 1,
+    "item_text": "Outbound shipment list confirmed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-02",
+    "template_id": "ctl-006",
+    "sequence": 2,
+    "item_text": "Items counted and tagged",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-03",
+    "template_id": "ctl-006",
+    "sequence": 3,
+    "item_text": "Packaging quality checked",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-04",
+    "template_id": "ctl-006",
+    "sequence": 4,
+    "item_text": "Dispatch docket generated",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-05",
+    "template_id": "ctl-006",
+    "sequence": 5,
+    "item_text": "Driver details recorded",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-06",
+    "template_id": "ctl-006",
+    "sequence": 6,
+    "item_text": "Customer notified",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-006-item-07",
+    "template_id": "ctl-006",
+    "sequence": 7,
+    "item_text": "Warehouse inventory updated",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-01",
+    "template_id": "ctl-007",
+    "sequence": 1,
+    "item_text": "Team briefing done",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-02",
+    "template_id": "ctl-007",
+    "sequence": 2,
+    "item_text": "Floor display reviewed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-03",
+    "template_id": "ctl-007",
+    "sequence": 3,
+    "item_text": "Focus product of day shared",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-04",
+    "template_id": "ctl-007",
+    "sequence": 4,
+    "item_text": "Targets for the day communicated",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-05",
+    "template_id": "ctl-007",
+    "sequence": 5,
+    "item_text": "Pending complaints addressed",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-06",
+    "template_id": "ctl-007",
+    "sequence": 6,
+    "item_text": "Stock availability verified",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-007-item-07",
+    "template_id": "ctl-007",
+    "sequence": 7,
+    "item_text": "Customer areas clean",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-01",
+    "template_id": "ctl-008",
+    "sequence": 1,
+    "item_text": "Identify this week's open leads",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-02",
+    "template_id": "ctl-008",
+    "sequence": 2,
+    "item_text": "Call top 5 pending leads",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-03",
+    "template_id": "ctl-008",
+    "sequence": 3,
+    "item_text": "Log outcomes in CRM",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-04",
+    "template_id": "ctl-008",
+    "sequence": 4,
+    "item_text": "Identify stuck deals",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-05",
+    "template_id": "ctl-008",
+    "sequence": 5,
+    "item_text": "Escalate where required",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  },
+  {
+    "item_id": "ctl-008-item-06",
+    "template_id": "ctl-008",
+    "sequence": 6,
+    "item_text": "Set next follow-up date",
+    "is_mandatory": true,
+    "data_source": "seeded"
+  }
+]

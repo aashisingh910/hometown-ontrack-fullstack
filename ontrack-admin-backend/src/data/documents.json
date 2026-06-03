@@ -1,0 +1,11 @@
+[
+  { "userId": "usr_s_022508", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/022508_aadhar.pdf", "status": "APPROVED", "uploadedAt": "2023-01-20" },
+  { "userId": "usr_s_022508", "documentType": "PAN", "fileUrl": "https://s3.amazonaws.com/hometown/docs/022508_pan.pdf", "status": "APPROVED", "uploadedAt": "2023-01-20" },
+  { "userId": "usr_s_036623", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/036623_aadhar.pdf", "status": "APPROVED", "uploadedAt": "2023-01-25" },
+  { "userId": "usr_s_036623", "documentType": "OFFER_LETTER", "fileUrl": "https://s3.amazonaws.com/hometown/docs/036623_offer.pdf", "status": "APPROVED", "uploadedAt": "2023-01-25" },
+  { "userId": "usr_s_056717", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/056717_aadhar.pdf", "status": "APPROVED", "uploadedAt": "2023-02-05" },
+  { "userId": "usr_s_058807", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/058807_aadhar.pdf", "status": "PENDING", "uploadedAt": "2026-05-15" },
+  { "userId": "usr_s_072222", "documentType": "PAN", "fileUrl": "https://s3.amazonaws.com/hometown/docs/072222_pan.pdf", "status": "REJECTED", "uploadedAt": "2026-04-10", "reviewRemarks": "Image unclear, please re-upload" },
+  { "userId": "usr_s_278356", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/278356_aadhar.pdf", "status": "APPROVED", "uploadedAt": "2023-03-20" },
+  { "userId": "usr_s_281784", "documentType": "AADHAR", "fileUrl": "https://s3.amazonaws.com/hometown/docs/281784_aadhar.pdf", "status": "PENDING", "uploadedAt": "2026-05-28" }
+]

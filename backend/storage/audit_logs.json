@@ -1,0 +1,47 @@
+[
+  {
+    "log_id": "alog-001",
+    "action": "data_import_complete",
+    "module": "employee_master",
+    "performed_by": "system",
+    "details": "181 employees imported from HRMS. 1 invalid site_code flagged.",
+    "timestamp": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "alog-002",
+    "action": "target_seeding_complete",
+    "module": "targets",
+    "performed_by": "system",
+    "details": "May 2026 targets seeded for 14 stores and 81 floor staff. Total Rs 12.55 Cr.",
+    "timestamp": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "alog-003",
+    "action": "course_assignment_complete",
+    "module": "learning",
+    "performed_by": "system",
+    "details": "Courses assigned to 181 employees based on role and department.",
+    "timestamp": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "alog-004",
+    "action": "skill_matrix_initialized",
+    "module": "skills",
+    "performed_by": "system",
+    "details": "Skill matrix created for 181 employees. Assessments not yet conducted.",
+    "timestamp": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  },
+  {
+    "log_id": "alog-005",
+    "action": "performance_alerts_generated",
+    "module": "reports",
+    "performed_by": "system",
+    "details": "Performance alerts generated from real employee and store data.",
+    "timestamp": "2026-05-29T10:00:00",
+    "data_source": "seeded"
+  }
+]
